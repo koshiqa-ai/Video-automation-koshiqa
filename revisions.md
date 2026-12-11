@@ -14,6 +14,16 @@ Entry format:
 
 ---
 
+## 2026-12-11 · HV-RestCardWhen · Review "video 2 first draft" (Mrinal, Frame.io, 2 comments)
+- **Asked:** 000 (0:43, "Save it for later"): "The text is not visible, can we zoom it here?" 001 (1:14, closing "Make it count" card): "Should also add the streak thing here?"
+- **Changed:**
+  - 000: slide 7 now zooms in, then circles (approved pattern): `zoom { x 288, y 830, scale 1.3, atWord "there's" }` + a ring on the "No benefit here" message at "no eligible" (was a dimming spotlight). The zoom centre sits between the message and "Save for later", so the tap on that button stays in view (1.5× pushed it off the bottom). Stills checked.
+  - Re-rendered on the latest `main` (after Videos 3–5 landed): 76.0 s, −17.0 LUFS, QA sheet: all 12 slides pass.
+- **Open:**
+  - 001 · streak: not added yet; needs the team's decision. The team's own lines exist (Video 1's set-aside `MOVED_TO_DOS_AND_DONTS`): "The Rest Card makes your day count as a 10,000-step day for your contest progress. But it doesn't save your daily streak." / "You still need at least 4,000 actual steps in a day to maintain your streak." Adding them = one short Tara take (+6–10 s), or they stay for Video 3 / a do's & don'ts video.
+  - Section cards are still silent: proposed lead-ins not yet approved.
+  - Video 2 never says "Koshiqa", so the pronunciation fix (2026-11-25 test) doesn't touch it.
+
 ## 2026-11-25 · HV-CappingCard · Tara take in, split per slide, final render (90.1 s)
 - **Asked:** the team attached the take (`ElevenLabs_2026-11-25T11_41_47__s0_v4.mp3`, 75.3 s, −27.6 LUFS), stored as `work/HV-CappingCard/vo-full-tara-s0.mp3`.
 - **Changed:**

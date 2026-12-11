@@ -49,7 +49,10 @@ export const REST_CARD_WHEN: HelpVideoSpec = {
     // 2 · When to save it
     { code: "S2", title: "Save it for later", accent: "later", peek: { expr: "wink", side: "right" },
       screen: shot("05", { taps: [{ x: 288, y: 1140, atWord: "Save it for later" }] }),
-      anno: { kind: "spotlight", target: { x: 288, y: 518, w: 528, h: 86, r: 14 }, atWord: "no eligible" },
+      // review 2026-11-22 (0:43): "the text is not visible, can we zoom it here?" → zoom, then circle; the zoom centre sits
+      // between the message (y 518) and Save for later (y 1140) so both stay in view
+      zoom: { x: 288, y: 830, scale: 1.3, atWord: "there's" },
+      anno: { kind: "ring", target: { x: 288, y: 518, w: 528, h: 86, r: 14 }, atWord: "no eligible" },
       vo: "If there's no eligible low-step day that can benefit from the card, or you've already cleared your contest deficit, there's no reason to use it. Save it for later!" },
     { code: "S2", title: "Small gain? Decide", accent: "Decide", peek: { expr: "thinking", side: "left" }, screen: shot("06"),
       zoom: { x: 288, y: 544, scale: 1.5, atWord: "benefit" },
