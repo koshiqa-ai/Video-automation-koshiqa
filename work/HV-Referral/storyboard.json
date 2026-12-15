@@ -1,0 +1,145 @@
+{
+  "title": "Referral · Video 1 · Let's take this to 1 crore (mission)",
+  "type": "explainer",
+  "subtitle": "Referral Script 1 (mission-centric) from the team's doc, word for word · screen from the referral recording (WhatsApp video, 2026-12-15) · 12 slides, about 75–82 s · voice: Tara, stability 0, one take after approval",
+  "beats": [
+    {
+      "n": "card",
+      "section": "Hook",
+      "layout": "F1",
+      "card": "More than an app",
+      "vo": "If you've stepped with Koshiqa... If you've earned your medal... If you've planted a tree with us... You already know: this is more than just an app.",
+      "flags": [
+        "<b>Type: explainer</b>. Script 1 tells the why (the mission, the growth, the goal) and what members get; there are no taps to follow and no list of separate questions, so it isn't a walkthrough or an FAQ. Script 2 is a separate video (it's in Torty's own voice and goes on to \"how referral works\"); I'll plan it once its second half arrives.",
+        "<b>F1 intro</b>: the headline follows the voice: \"Stepped with Koshiqa?\" (Torty <code>excited</code>) → \"Earned your medal?\" (<code>happy</code>, on \"medal\") → \"Planted a tree?\" (<code>smile</code>, on \"tree\") → \"More than an app\" (<code>wink</code>, on \"know\"). No day card: this video isn't about steps on one day.",
+        "<b>Speaker</b>: the doc asks for Master Oogway (Kung Fu Panda). He's a DreamWorks character, so he can't be drawn or imitated in the video. Torty stays the host, as in every video; the voice is Tara (the project voice).",
+        "<b>Length: about 75–82 s</b> at Tara's pace, with the rewards slide held long enough to read. That's at or just over the 75 s explainer guideline. If it runs over, the easiest trim is the opening (one \"If you've...\" line, ~3 s).",
+        "<b>Scene types (5)</b>: E7, E4, C1, E6, C2, plus F1/F2 and one phone slide. No scene runs twice in a row."
+      ]
+    },
+    {
+      "n": "card",
+      "section": "The mission",
+      "layout": "E7",
+      "card": "Fit India, Green India",
+      "vo": "It's a movement for a Fit India and a Green India.",
+      "flags": [
+        "<b>E7</b> (the key message, made large as the doc asks): \"A movement for\" / \"a Fit & Green India\", with \"Fit & Green India\" boxed in mint and the <code>steps</code> icon above."
+      ]
+    },
+    {
+      "n": "card",
+      "section": "The mission",
+      "layout": "E4",
+      "card": "Under 200 → 2 lakh",
+      "vo": "What started with less than 200 participants, 2 years ago, has turned into a community of 2 lakh participants already.",
+      "was": "What started with less than 200 participants, 2 years ago has turned into a community of 2L participants already.",
+      "why": "\"2L\" is written out as \"2 lakh\" so the voice says it right (it would read the letter L). A comma after \"2 years ago\" for the pause.",
+      "flags": [
+        "<b>E4</b> (progress in stages): first step \"Under 200, 2 years ago\", next step \"2 lakh today\"."
+      ]
+    },
+    {
+      "n": "card",
+      "section": "The mission",
+      "layout": "C1",
+      "card": "1 crore Indians",
+      "vo": "And now, it's time to spread it even further. Let's take this to 1 crore Indians.",
+      "flags": [
+        "<b>C1</b> (one striking number): eyebrow \"NEXT STOP\", the number \"1\" with the unit \"crore\", label \"Indians\", landing on \"crore\"."
+      ]
+    },
+    {
+      "n": "#05",
+      "section": "Invite your circle",
+      "layout": "S2",
+      "card": "Invite your circle",
+      "vo": "If you love being part of this journey, invite your friends, family, and colleagues to join you.",
+      "image": "05.png",
+      "flags": [
+        "<b>From the referral recording (0:32)</b>: the top of the referral page. The headline shows first (<code>titleFirst</code>), then the phone rises; the WhatsApp button is ringed on \"invite\". Torty peeks from the left (the button is bottom-right).",
+        "<b>Cleaned</b>: the recorder's floating tab on the right edge is removed and the Android navigation bar cut off (<code>scripts/prep-referral-screens.py</code>); the status bar with the red recorder pill is replaced by a clean one.",
+        "<b>Your call</b>: the referral code <code>j4xlqu84</code> is the recording account's own code. It's harmless to show, but anyone watching could use it. Keep it, or blur it?",
+        "Script 1 doesn't say <i>where</i> the page is (Explore Koshiqa → Invite Friends, or Profile → Your Referrals). I've left that to Script 2."
+      ]
+    },
+    {
+      "n": "card",
+      "section": "Invite your circle",
+      "layout": "E6",
+      "card": "Together, let's build",
+      "vo": "Let's build healthier habits, stronger streaks, and greener cities, together.",
+      "flags": [
+        "<b>E6</b> (three things under one heading): \"Together, let's build\" → \"Healthier habits\", \"Stronger streaks\", \"Greener cities\", each landing as it's spoken."
+      ]
+    },
+    {
+      "n": "card",
+      "section": "A small thank you",
+      "layout": "E7",
+      "card": "A small thank you",
+      "vo": "Oh, and yes, we've got a small thank you for you too.",
+      "flags": [
+        "<b>E7</b>: \"Oh, and yes:\" / \"a small thank you\", with \"thank you\" boxed and the <code>gift</code> icon. It works as the lead-in to the rewards."
+      ]
+    },
+    {
+      "n": "card",
+      "section": "A small thank you",
+      "layout": "C1",
+      "card": "1,000 Koins",
+      "vo": "1,000 Koins for every successful referral.",
+      "flags": [
+        "<b>C1</b>: \"1,000\" counts up with the unit \"Koins\", label \"every successful referral\". This matches the app (\"Earn 1000 koins with each referral\")."
+      ]
+    },
+    {
+      "n": "card",
+      "section": "A small thank you",
+      "layout": "C2",
+      "card": "Rewards for milestones",
+      "vo": "A cute Torty T-shirt for every Influencer with 10 referrals. A Decathlon bag for every Change Maker with 20 referrals. And a Noise smartwatch for every Legacy Builder with 50 referrals.",
+      "was": "Cute Torty Tshirt - for every INFLUENCER with 10 referrals / A Decathlon Bag - for every CHANGE MAKER with 20 referrals / A Noise Smartwatch - for every LEGACY BUILDER with 50 referrals",
+      "why": "Joined into sentences for the voice (\"A cute…\", \"And a…\"); words unchanged. The capitals become normal case, since the voice can't shout a word.",
+      "hold": 14,
+      "flags": [
+        "<b>C2</b> (three things): three circles, T-shirt, bag and smartwatch, each landing on its word, labelled \"Influencer · 10\", \"Change Maker · 20\", \"Legacy Builder · 50\". Held about 14 s.",
+        "<b>⚠ The numbers don't match the app.</b> The app's leaderboard lists: 1000 Koins at 1+ referrals, <b>Torty T-shirt at 5+</b>, <b>Quechua Bag at 10+</b>, <b>Smart Watch at 20+</b> and a <b>Pull-up Bar at 30+</b> (Torch Bearer). The script says 10, 20 and 50. Which is right? If the rewards are changing, the app needs updating before this video goes out; otherwise the script does. I won't voice it until this is settled.",
+        "<b>Torch Bearer (Pull-up Bar)</b> is in the app but not in the script. Leave it out, or add a line?",
+        "<b>Community photos</b> (\"Add photos from the community\"): none were attached. Please send one per reward, with the members' consent. There's no photo layout in design.md yet; I'd show each photo in the circle of its reward here, or give each reward its own slide with the photo in the phone (one more slide each, +~4 s). Until the photos come, the circles use the app's own reward art (cut from the recording; it's shown greyed and locked there).",
+        "<b>Brand names</b>: Decathlon and Noise are said in the voice; no logos are drawn. The app calls them \"Quechua Bag\" (Quechua is Decathlon's brand) and \"Smart Watch\"."
+      ]
+    },
+    {
+      "n": "card",
+      "section": "The real reward",
+      "layout": "E7",
+      "card": "Your circle, fitter",
+      "vo": "But honestly? The real reward is seeing your circle getting fitter.",
+      "flags": [
+        "<b>E7</b>: \"The real reward?\" / \"your circle, fitter\", with \"fitter\" boxed and the <code>heart</code> icon."
+      ]
+    },
+    {
+      "n": "card",
+      "section": "The real reward",
+      "layout": "E4",
+      "card": "One person at a time",
+      "vo": "And knowing you played a part in making India step stronger, one person at a time.",
+      "flags": [
+        "<b>E4</b> (stairs): \"One person at a time\" → \"India steps stronger\". The same scene as the growth slide, used again on purpose: it ties \"one at a time\" back to the 200 → 2 lakh climb."
+      ]
+    },
+    {
+      "n": "card",
+      "section": "Close",
+      "layout": "F2",
+      "card": "India's 10,000 step app",
+      "vo": "Koshiqa. India's 10,000 step app.",
+      "flags": [
+        "<b>F2</b>: Torty <code>happy</code>, \"India's 10,000 step app\" underneath.",
+        "I read \"In the end\" as a direction (show this at the end), not a line to say. Tell me if it should be voiced."
+      ]
+    }
+  ]
+}

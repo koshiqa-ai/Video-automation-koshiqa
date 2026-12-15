@@ -14,6 +14,21 @@ Entry format:
 
 ---
 
+## 2026-12-16 · HV-Referral · Referral Video 1 (Script 1, mission) storyboard for review
+- **Asked:** "Make the video using /koshiqa-help-video", with the team's referral doc (Script 1 "Mission Centric" complete; Script 2 "User's Story" stops at "Let me explain you how referral works") and two silent Android recordings (WhatsApp videos, 2026-12-15: Rec A 2:16 Home → Explore → Invite Friends → referral page → share sheet; Rec B 0:18 Profile → Account Settings → Your Referrals).
+- **Changed:**
+  - `work/HV-Referral/`: both recordings, frames (A 44 screens, B 4), `storyboard.json`, `05.png`.
+  - New `scripts/prep-referral-screens.py`: 05 referral page top (0:31.9), recorder tab on the right edge inpainted (tab + shadow), Android nav bar cut off.
+  - `storyboards/HV-Referral.html`: 12 beats, ~75–82 s.
+- **Why / decisions:**
+  - **Type: explainer** (mission, growth, goal and rewards; no taps, no question list). Script 2 is a separate video, planned when its second half arrives.
+  - Plan: F1 intro (4 headline steps) → E7 (Fit & Green India) → E4 (under 200 → 2 lakh) → C1 (1 crore) → S2 referral page (ring on WhatsApp) → E6 (habits, streaks, cities) → E7 (a small thank you) → C1 (1,000 Koins) → C2 (three reward tiers) → E7 (the real reward) → E4 (one person at a time) → F2 (India's 10,000 step app). Five scene types, none back to back.
+  - Script kept word for word, except "2L" → "2 lakh" (the voice would read the letter) and the reward lines joined into sentences. "In the end" read as a direction.
+  - The doc's speaker, Master Oogway (Kung Fu Panda), is a DreamWorks character: not drawn or imitated; Torty stays the host.
+- **Flags for the team:** reward thresholds in the script (T-shirt 10, bag 20, smartwatch 50) don't match the app (T-shirt 5+, Quechua Bag 10+, Smart Watch 20+, Pull-up Bar 30+); Torch Bearer not in the script; community photos not attached, and design.md has no photo layout; keep or blur the referral code j4xlqu84; length at or just over 75 s.
+
+---
+
 ## 2026-12-11 · HV-RestCardWhen · Review "video 2 first draft" (Mrinal, Frame.io, 2 comments)
 - **Asked:** 000 (0:43, "Save it for later"): "The text is not visible, can we zoom it here?" 001 (1:14, closing "Make it count" card): "Should also add the streak thing here?"
 - **Changed:**
