@@ -14,6 +14,25 @@ Entry format:
 
 ---
 
+## 2026-12-16 · HV-ZeroSteps · Storyboard for review (stuck at zero steps)
+- **Asked:** "make the video using /koshiqa-help-video" from the team's Zero Steps script and two Android screen recordings (WhatsApp copies, 2026-12-15 09.39.37 = Koshiqa, 09.39.44 = Google Fit).
+- **Changed:**
+  - `scripts/prep-zero-steps-screens.py` (new): picks 9 frames from the two recordings and blurs avatars, the Google Fit email and the account chooser.
+  - `work/HV-ZeroSteps/storyboard.json` + `01–09.png`; `storyboards/HV-ZeroSteps.html` (14 beats, ~76 s estimate).
+- **Why / decisions:**
+  - **Type: walkthrough** (one problem, a fix to follow in order, from recordings), with two branch sections, "If yes: check Koshiqa" and "If no: fix Google Fit". Branch shown in the headlines ("Yes? Check your email", "No? Uninstall Google Fit").
+  - Script kept word for word, split across slides. Only changes: "1." dropped + "?" added on the Google Fit question; the P.S. bracket voiced as its own sentence.
+  - No screens for uninstalling Koshiqa or pairing a watch → P1 / P2 pointer slides.
+  - Raw frames and frame sheets are not committed: they show real names and emails. Re-make them from the recordings with `recording-frames.py`.
+- **Open (flagged in the storyboard):**
+  - ⚠ The script says the email is "below your step graph", but today's Android home shows no email there; the recording shows it in Profile → Account Settings → Google Fit Account. Need a line change or a recording of the home with the email.
+  - "set it once" (→ "set it up once"?); "P.S." read aloud; ~76 s vs the 30–40 s walkthrough guideline (script promises 1 minute).
+  - Mockups at build: account chooser (dark top; neutral made-up accounts) and the two Play Store sheets (dark top).
+  - Recordings are 560 px WhatsApp copies, slightly soft at phone size; originals would be sharper.
+  - Android phone frame question (system thread) still open.
+
+---
+
 ## 2026-12-16 · HV-Referral · Referral Video 1 (Script 1, mission) storyboard for review
 - **Asked:** "Make the video using /koshiqa-help-video", with the team's referral doc (Script 1 "Mission Centric" complete; Script 2 "User's Story" stops at "Let me explain you how referral works") and two silent Android recordings (WhatsApp videos, 2026-12-15: Rec A 2:16 Home → Explore → Invite Friends → referral page → share sheet; Rec B 0:18 Profile → Account Settings → Your Referrals).
 - **Changed:**
