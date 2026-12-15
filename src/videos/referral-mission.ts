@@ -77,7 +77,7 @@ export const REFERRAL_MISSION: HelpVideoSpec = {
       vo: "And knowing you played a part in making India step stronger, one person at a time." },
 
     // 5 · Close
-    { code: "F2", pose: "happy", title: "India's\u00a010,000 step\u00a0app", accent: "10,000",
+    { code: "F2", pose: "happy", minSec: 3.6, title: "India's\u00a010,000 step\u00a0app", accent: "10,000",
       vo: "Koshiqa. India's 10,000 step app." },
   ],
 };

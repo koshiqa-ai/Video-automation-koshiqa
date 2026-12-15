@@ -46,6 +46,21 @@ Entry format:
   - Recordings are 560 px WhatsApp copies, slightly soft at phone size; originals would be sharper.
   - Android phone frame question (system thread) still open.
 
+---
+
+## 2026-12-16 · HV-Referral · Tara take in, split per slide, final render (74.4 s)
+- **Asked:** the team attached the take (`ElevenLabs_audio_elevenlabs-v4_If_youve_stepp_2026-12-15T20_15_34.mp3`, 68.8 s, −26.8 LUFS), stored as `work/HV-Referral/vo-full-tara-s0.mp3`.
+- **Changed:**
+  - New `scripts/prep-referral-vo.py` (Videos 4–5 method): cuts the take into 12 slide clips at the pauses after each line, one fixed +11 dB gain + limiter, phrase-based word marks.
+  - `public/vo/HV-Referral/01–12.wav` (about −16 to −17 LUFS), `src/videos/vo-durations.json` (durations + marks), `work/HV-Referral/qa.json`.
+  - `src/videos/referral-mission.ts`: F2 `minSec: 3.6`, so the end card holds after the 2.8 s line.
+- **Why / decisions:** phrase starts from a Whisper base.en transcript of all 31 stretches between pauses; every line matched the script. Whisper wrote "Koshiqa" as "Goshika" / "Korsh" and "Torty T-shirt" as "dot E.T shirt"; these look like transcript errors, but listen at 0:00 (Koshiqa), 0:44 (Torty T-shirt) and 1:10 (Koshiqa) to confirm. Koshiqa's pronunciation is still the open 3-way test from 2026-11-25.
+- **QA:** all 12 slides pass, checked at each slide's end and at the cues: F1 headline steps on "earned", "planted" and "know"; the referral screen with its name first and the ring on WhatsApp at "invite"; the three C2 rewards on "T-shirt", "Decathlon" and "Noise"; the E4 steps; the end card. Torty never covers the content; no black tops, recorder overlays or visible code. Mix −16.7 LUFS integrated.
+- **Output:** `out/HV-Referral.mp4` (74.4 s, 12 slides, Tara + music), `out/HV-Referral-qa.png`.
+- **Open:** community photos for the three rewards (icons until then); the app's milestone screen still shows 5+/10+/20+/30+; Script 2 waiting for its second half; Hindi version not started.
+
+---
+
 ## 2026-12-16 · HV-Referral · Team answers in; spec, stills checked, one Tara take started
 - **Asked:** answers to the storyboard flags: "1. Script numbers are right, edit on the app layout 2. Leave it 3. fine 4. Blur it". Taken as approval of the storyboard.
 - **Changed:**
