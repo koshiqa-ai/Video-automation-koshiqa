@@ -31,6 +31,20 @@ Entry format:
   - Recordings are 560 px WhatsApp copies, slightly soft at phone size; originals would be sharper.
   - Android phone frame question (system thread) still open.
 
+## 2026-12-16 · HV-Referral · Team answers in; spec, stills checked, one Tara take started
+- **Asked:** answers to the storyboard flags: "1. Script numbers are right, edit on the app layout 2. Leave it 3. fine 4. Blur it". Taken as approval of the storyboard.
+- **Changed:**
+  - `src/videos/referral-mission.ts` (new, 12 slides, id `HV-Referral`), registered in `index.ts`.
+  - `src/screens/ui.tsx`: three line icons for the C2 rewards (`tshirt`, `backpack`, `watch`), until the community photos arrive.
+  - `scripts/prep-referral-screens.py`: the phone slide now uses the page settled at 0:38.1 (reward card, code and WhatsApp mid-screen); the page top (0:31.9) put the code and button at the very bottom, under Torty and cut by the phone frame. Recorder tab and circle inpainted, the next "Voices of Koshiqa" card painted out, nav bar cut, **referral code blurred**.
+  - `storyboards/HV-Referral.html/.json`, `public/screens/HV-Referral/05.png` (re-imported).
+- **Why / decisions:**
+  - Reward numbers: the script's (10 / 20 / 50) are right; the app's milestone screen is the team's to update (the video shows no app screen with thresholds). Torch Bearer left out.
+  - C2 labels are "10 / 20 / 50 referrals" (the tier names are voiced; "Influencer · 10" wrapped in the 320 px label). Community photos go into the circles (`items[].image`) when they arrive.
+  - F2 title keeps "step app" together (` `), so "app" isn't left alone on the second line.
+  - **Voice:** one Tara take (stability 0, eleven_v4) of the whole script, one paragraph per slide, node "Referral Video 1 · Mission (EN) · Tara, stability 0" in flow `Dz6Bnyq2uzZtpw0aO4hE`. 528 credits.
+- **Output:** stills checked with estimated timings (`out/HV-Referral-qa.png`). Waiting for the team to download the take; then split, level, render, QA.
+
 ---
 
 ## 2026-12-16 · HV-Referral · Referral Video 1 (Script 1, mission) storyboard for review

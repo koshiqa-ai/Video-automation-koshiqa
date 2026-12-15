@@ -1,7 +1,7 @@
 {
   "title": "Referral · Video 1 · Let's take this to 1 crore (mission)",
   "type": "explainer",
-  "subtitle": "Referral Script 1 (mission-centric) from the team's doc, word for word · screen from the referral recording (WhatsApp video, 2026-12-15) · 12 slides, about 75–82 s · voice: Tara, stability 0, one take after approval",
+  "subtitle": "Referral Script 1 (mission-centric) from the team's doc, word for word · screen from the referral recording (WhatsApp video, 2026-12-15) · 12 slides, about 75–82 s · voice: Tara, stability 0, one take · review answers in (2026-12-16)",
   "beats": [
     {
       "n": "card",
@@ -57,10 +57,10 @@
       "vo": "If you love being part of this journey, invite your friends, family, and colleagues to join you.",
       "image": "05.png",
       "flags": [
-        "<b>From the referral recording (0:32)</b>: the top of the referral page. The headline shows first (<code>titleFirst</code>), then the phone rises; the WhatsApp button is ringed on \"invite\". Torty peeks from the left (the button is bottom-right).",
-        "<b>Cleaned</b>: the recorder's floating tab on the right edge is removed and the Android navigation bar cut off (<code>scripts/prep-referral-screens.py</code>); the status bar with the red recorder pill is replaced by a clean one.",
-        "<b>Your call</b>: the referral code <code>j4xlqu84</code> is the recording account's own code. It's harmless to show, but anyone watching could use it. Keep it, or blur it?",
-        "Script 1 doesn't say <i>where</i> the page is (Explore Koshiqa → Invite Friends, or Profile → Your Referrals). I've left that to Script 2."
+        "<b>From the referral recording (0:38)</b>: the referral page with the reward card (friend gets 500, you get 1,000), the code and the WhatsApp button mid-screen. The headline shows first (<code>titleFirst</code>), then the phone rises; the WhatsApp button is ringed on \"invite\". Torty peeks from the left. (The page top at 0:32 put the code and button at the very bottom, under Torty and cut by the phone.)",
+        "<b>Cleaned</b>: the recorder's floating tab and circle on the right edge removed, the next \"Voices of Koshiqa\" card peeking in at the bottom-right painted out, the Android navigation bar cut off (<code>scripts/prep-referral-screens.py</code>); the status bar with the red recorder pill is replaced by a clean one.",
+        "Script 1 doesn't say <i>where</i> the page is (Explore Koshiqa → Invite Friends, or Profile → Your Referrals). I've left that to Script 2.",
+        "<b>Referral code blurred</b> (team, 2026-12-16)."
       ]
     },
     {
@@ -103,10 +103,9 @@
       "why": "Joined into sentences for the voice (\"A cute…\", \"And a…\"); words unchanged. The capitals become normal case, since the voice can't shout a word.",
       "hold": 14,
       "flags": [
-        "<b>C2</b> (three things): three circles, T-shirt, bag and smartwatch, each landing on its word, labelled \"Influencer · 10\", \"Change Maker · 20\", \"Legacy Builder · 50\". Held about 14 s.",
-        "<b>⚠ The numbers don't match the app.</b> The app's leaderboard lists: 1000 Koins at 1+ referrals, <b>Torty T-shirt at 5+</b>, <b>Quechua Bag at 10+</b>, <b>Smart Watch at 20+</b> and a <b>Pull-up Bar at 30+</b> (Torch Bearer). The script says 10, 20 and 50. Which is right? If the rewards are changing, the app needs updating before this video goes out; otherwise the script does. I won't voice it until this is settled.",
-        "<b>Torch Bearer (Pull-up Bar)</b> is in the app but not in the script. Leave it out, or add a line?",
-        "<b>Community photos</b> (\"Add photos from the community\"): none were attached. Please send one per reward, with the members' consent. There's no photo layout in design.md yet; I'd show each photo in the circle of its reward here, or give each reward its own slide with the photo in the phone (one more slide each, +~4 s). Until the photos come, the circles use the app's own reward art (cut from the recording; it's shown greyed and locked there).",
+        "<b>C2</b> (three things): three circles, T-shirt, bag and smartwatch, each landing on its word, labelled \"10 referrals\", \"20 referrals\", \"50 referrals\" (the tier names are in the voice; with them the labels wrapped). Headline \"Milestone rewards\".",
+        "<b>Decided (team, 2026-12-16)</b>: the script's numbers are right (10, 20, 50); the app's milestone screen will be updated to match. Torch Bearer (Pull-up Bar) is left out.",
+        "<b>Community photos</b>: each photo goes inside its reward's circle once it arrives (with the members' consent). Until then the circles show line icons (T-shirt, backpack, watch); the app's reward art is greyed and locked in the recording, so it isn't used.",
         "<b>Brand names</b>: Decathlon and Noise are said in the voice; no logos are drawn. The app calls them \"Quechua Bag\" (Quechua is Decathlon's brand) and \"Smart Watch\"."
       ]
     },
