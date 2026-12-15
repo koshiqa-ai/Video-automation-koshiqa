@@ -1,0 +1,132 @@
+{
+ "id": "HV-ZeroSteps",
+ "seconds": 70.9,
+ "slides": [
+  {
+   "n": 1,
+   "code": "F1",
+   "frame": 194,
+   "sec": 6.7,
+   "peek": null,
+   "title": "Stuck at zero steps?",
+   "vo": "Hello Hello, Heard you are stuck at zero steps. Let me help you solve it in the next 1 minute."
+  },
+  {
+   "n": 2,
+   "code": "S2",
+   "frame": 274,
+   "sec": 2.7,
+   "peek": "right thinking",
+   "title": "Break it down",
+   "vo": "First, let's break down the problem:"
+  },
+  {
+   "n": 3,
+   "code": "S2",
+   "frame": 354,
+   "sec": 2.7,
+   "peek": "left thinking",
+   "title": "Steps in Google Fit?",
+   "vo": "Are you getting steps in your Google Fit?"
+  },
+  {
+   "n": 4,
+   "code": "S2",
+   "frame": 670,
+   "sec": 10.5,
+   "peek": null,
+   "title": "Yes? Check your email",
+   "vo": "If yes, then it is very simple. In Account Settings, under Google Fit Account, you'll see your email id - please see if this is matching with your Google Fit email Id."
+  },
+  {
+   "n": 5,
+   "code": "S2",
+   "frame": 753,
+   "sec": 2.8,
+   "peek": null,
+   "title": "Tap Change",
+   "vo": "If not, just click on change"
+  },
+  {
+   "n": 6,
+   "code": "S2",
+   "frame": 831,
+   "sec": 2.6,
+   "peek": "right smile",
+   "title": "Pick the right one",
+   "vo": "and select the right email id."
+  },
+  {
+   "n": 7,
+   "code": "P1",
+   "frame": 1069,
+   "sec": 7.9,
+   "peek": "right determined",
+   "title": "Email matches?",
+   "vo": "If the email id is also matching, then please uninstall Koshiqa app, install it again and then set it up once"
+  },
+  {
+   "n": 8,
+   "code": "S2",
+   "frame": 1219,
+   "sec": 5,
+   "peek": null,
+   "title": "Allow activity access",
+   "vo": "and this time make sure you give the necessary activity permissions to the app"
+  },
+  {
+   "n": 9,
+   "code": "S2",
+   "frame": 1297,
+   "sec": 2.6,
+   "peek": "left excited",
+   "title": "Count your steps",
+   "vo": "so that we can count your steps."
+  },
+  {
+   "n": 10,
+   "code": "S2",
+   "frame": 1443,
+   "sec": 4.9,
+   "peek": "right determined",
+   "title": "Uninstall Google Fit",
+   "vo": "If no, then let's fix this first. Uninstall Google Fit,"
+  },
+  {
+   "n": 11,
+   "code": "S2",
+   "frame": 1521,
+   "sec": 2.6,
+   "peek": "left smile",
+   "title": "Install it again",
+   "vo": "Install it again"
+  },
+  {
+   "n": 12,
+   "code": "S2",
+   "frame": 1685,
+   "sec": 5.5,
+   "peek": null,
+   "title": "Give all permissions",
+   "vo": "and please make sure you give all the necessary permissions so that it can count your steps."
+  },
+  {
+   "n": 13,
+   "code": "P2",
+   "frame": 1990,
+   "sec": 10.2,
+   "peek": "right wink",
+   "title": "Smartwatch?",
+   "vo": "One more thing: If you are using a smartwatch, please connect your smartwatch to Google Fit. Read up a guide on the internet on how to pair for your watch brand and model."
+  },
+  {
+   "n": 14,
+   "code": "F2",
+   "frame": 2120,
+   "sec": 4.3,
+   "peek": null,
+   "title": "Steps flow in",
+   "vo": "Once done, your steps will automatically flow into Koshiqa"
+  }
+ ]
+}

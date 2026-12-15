@@ -34,11 +34,11 @@ export const ZERO_STEPS: HelpVideoSpec = {
       screen: shot("01"), anno: { kind: "ring", target: { x: 283, y: 455, w: 170, h: 116, r: 58 }, atWord: "problem" },
       vo: "First, let's break down the problem:" },
     { code: "S2", title: "Steps in Google Fit?", accent: "Google Fit?", peek: { expr: "thinking", side: "left" },
-      screen: shot("02"), anno: { kind: "ring", target: { x: 288, y: 342, w: 230, h: 72, r: 36 }, atWord: "steps" },
+      screen: shot("02"), anno: { kind: "ring", target: { x: 288, y: 348, w: 200, h: 54, r: 27 }, atWord: "steps" } /* 1,040 only, not the Heart Points 0 above */,
       vo: "Are you getting steps in your Google Fit?" },
 
     // If yes: check Koshiqa
-    { code: "S2", title: "Yes? Check your email", accent: "Yes?", peek: { expr: "smile", side: "right" },
+    { code: "S2", title: "Yes? Check your email", accent: "Yes?", // no peek: the ring on the email runs into his corner (QA)
       screen: shot("03"), // no zoom: the email is blurred
       anno: { kind: "ring", target: { x: 222, y: 1061, w: 420, h: 66, r: 18 }, atWord: "matching" },
       vo: "If yes, then it is very simple. In Account Settings, under Google Fit Account, you'll see your email id - please see if this is matching with your Google Fit email Id." },

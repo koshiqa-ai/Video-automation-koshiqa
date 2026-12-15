@@ -46,7 +46,8 @@ def placeholder(path, which):
     (cx, cy), r = PLACEHOLDER[which]
     im = Image.open(path).convert("RGB")
     S = 4
-    box = (int(cx - r - 3), int(cy - r - 3), int(cx + r + 3), int(cy + r + 3))
+    pad = 3 if which == "tl" else 12
+    box = (int(cx - r - pad), int(cy - r - pad), int(cx + r + pad), int(cy + r + pad))
     patch = im.crop(box).resize(((box[2] - box[0]) * S, (box[3] - box[1]) * S), Image.LANCZOS)
     d = ImageDraw.Draw(patch)
     c = ((cx - box[0]) * S, (cy - box[1]) * S)
@@ -56,6 +57,9 @@ def placeholder(path, which):
         d.ellipse((c[0] - R * .32, c[1] - R * .58, c[0] + R * .32, c[1] - R * .02), fill=(150, 158, 168))
         d.pieslice((c[0] - R * .62, c[1] + R * .05, c[0] + R * .62, c[1] + R * 1.2), 180, 360, fill=(150, 158, 168))
     else:
+        # paint out Google's coloured ring too: its top touches the row the renderer stretches into the status bar
+        W8 = R + 9 * S
+        d.ellipse((c[0] - W8, c[1] - W8, c[0] + W8, c[1] + W8), fill=(253, 253, 253))
         d.ellipse((c[0] - R, c[1] - R, c[0] + R, c[1] + R), fill=(46, 125, 50))
         try:
             f = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", int(R * 1.1))
@@ -93,3 +97,10 @@ for name, outs in TO_PUBLIC.items():
         if name in AVATARS:
             placeholder(dst, AVATARS[name])
         print(dst)
+
+# Allow Fit (video 10.png): the recorder's faint touch circle from the earlier tap, bottom right of the pop-up
+im = Image.open(os.path.join(PUB, "10.png")).convert("RGB")
+bg = im.getpixel((462, 1226))
+ImageDraw.Draw(im).ellipse((498 - 18, 1226 - 18, 498 + 18, 1226 + 18), fill=bg)
+im.save(os.path.join(PUB, "10.png"))
+print("10.png: touch circle painted out")

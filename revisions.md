@@ -14,6 +14,16 @@ Entry format:
 
 ---
 
+## 2026-12-16 · HV-ZeroSteps · Tara take in, split per slide, final render (70.9 s)
+- **Asked:** the team attached the take (`ElevenLabs_audio_elevenlabs-v4_Hello_Hello__He_2026-12-15T20_17_03.mp3`, 62.6 s, −27.8 LUFS), stored as `work/HV-ZeroSteps/vo-full-tara-s0.mp3`.
+- **Changed:**
+  - New `scripts/prep-zero-steps-vo.py` (Video 5's method): 14 slide clips cut at the pauses after each line, one fixed +11.5 dB gain + limiter, phrase-based word marks; a clip never runs into the next stretch. `vo-split.py` flagged 6 cuts, so the cuts come from a Whisper transcript (base.en, checked with small.en) of the 32 stretches between pauses. Slides 5/6 ("…click on change | and select…") share one stretch: cut in the 0.08 s gap at 22.96 s.
+  - `public/vo/HV-ZeroSteps/01–14.wav`, `src/videos/vo-durations.json` (durations + marks), `work/HV-ZeroSteps/qa.json`.
+  - From QA: slide 4 has no Torty (he covered the end of the email ring); slide 3's ring is tighter, on 1,040 only (it clipped the Heart Points 0); the Google Fit avatar placeholder no longer keeps Google's coloured ring (its red top was stretched into the status bar as a red mark); the Allow Fit screen's second, faint touch circle (bottom right) painted out.
+- **QA:** all 14 slides pass, checked at the end of each slide and at the cues: rings on 0, 1,040 (Google Fit), the email line and 1,040 (Koshiqa); taps on Change Email-id, the first account, Allow (Koshiqa), Uninstall, Install, Allow (Fit). Headlines on one line; no Torty over a target; no personal data; no black tops; mix −17.1 LUFS.
+- **Output:** `out/HV-ZeroSteps.mp4` (70.9 s, 14 slides, Tara + music), `out/HV-ZeroSteps-qa.png`.
+- **Open:** 70.9 s vs the 30–40 s walkthrough guideline (the script promises 1 minute); "Koshiqa" pronunciation (said once, at the end; Whisper heard "Koshika"); listen at 0:16: Whisper heard "you see your email id" where the script says "you'll see"; the two dimmed dialog screens (Google Fit Account sheet, Allow pop-ups) are used as recorded; Android phone frame (system thread); Hindi version not started.
+
 ## 2026-12-16 · HV-ZeroSteps · Spec, mockups, stills checked; one Tara take generated
 - **Asked:** "build it". Wording settled with the team: the email line becomes "In Account Settings, under Google Fit Account, you'll see your email id"; "set it once" → "set it up once"; "P.S." → "One more thing:".
 - **Changed:**
