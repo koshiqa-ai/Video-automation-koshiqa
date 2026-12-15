@@ -244,7 +244,6 @@ const PATHS: Record<string, string> = {
   copy: "M8 8h11v11H8zM5 16V5h11",
   lock: "M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3",
   phone: "M8 3h8v18H8zM11 18h2",
-  watch: "M8 7h8v10H8zM9 7l1-4h4l1 4M9 17l1 4h4l1-4M12 10v2.5l1.5 1.5",
   book: "M5 5a2 2 0 0 1 2-2h11v15H7a2 2 0 0 0-2 2zM5 20a2 2 0 0 0 2 2h11v-4",
   bell: "M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5a2 2 0 0 0 4 0",
   // referral rewards (HV-Referral C2, until the community photos arrive)
