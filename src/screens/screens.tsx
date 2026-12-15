@@ -3,6 +3,7 @@
 // Element positions line up with the gesture coordinates in data/faqs.ts.
 import React from "react";
 import { PowerCard, RestCalendar, RestCalendarTop } from "./rest-card-screens";
+import { AccountChooser, PlayStoreFit } from "./zero-steps-screens";
 import { Img, interpolate, staticFile } from "remotion";
 import { APP } from "../theme/themes";
 import {
@@ -633,6 +634,8 @@ export const SCREENS: Record<string, React.FC<ScreenProps & Record<string, any>>
   "rest-calendar-top": RestCalendarTop,
   "rest-calendar": RestCalendar,
   "power-card": PowerCard,
+  "account-chooser": AccountChooser,
+  "play-store-fit": PlayStoreFit,
   "health-permissions": HealthPermissions,
   battery: Battery,
   "home-sync": HomeSync,

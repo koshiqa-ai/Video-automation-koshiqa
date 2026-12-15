@@ -1,0 +1,289 @@
+{
+ "id": "HV-ZeroSteps",
+ "type": "walkthrough",
+ "title": "Zero Steps · Stuck at zero steps? Fix it in 1 minute",
+ "source": "HV-ZeroSteps.html",
+ "sections": [
+  "Break it down",
+  "If yes: check Koshiqa",
+  "If no: fix Google Fit",
+  "P.S. Smartwatch"
+ ],
+ "beats": [
+  {
+   "n": "card",
+   "kind": "card",
+   "section": null,
+   "cut": false,
+   "hold": 8.0,
+   "card": "Stuck at zero steps?",
+   "vo": "Hello Hello, Heard you are stuck at zero steps. Let me help you solve it in the next 1 minute.",
+   "role": null,
+   "layout": "F1",
+   "sub": null,
+   "was": null,
+   "why": null,
+   "flags": [
+    "Type: walkthrough. The script is one problem with a fix to follow, step by step: check Google Fit, then either check the email and reinstall Koshiqa, or reinstall Google Fit. That's \"what to tap, in order\", not a set of separate questions (FAQ) or a feature's what and why (explainer). The two branches become two sections, and each headline says which branch it's on (\"Yes? …\", \"No? …\").",
+    "F1 intro: the headline follows the voice: \"Stuck at zero steps?\" (Torty worried), then \"Fixed in 1 minute\" (Torty determined) on \"Let me help\".",
+    "Length: about 70–80 s (estimate at Tara's pace). The walkthrough guideline is 30–40 s, and longer fix-it flows are allowed. The script promises \"the next 1 minute\". I've kept every word; if it runs long, trims are your call.",
+    "\"Hello Hello\" is kept as written."
+   ]
+  },
+  {
+   "n": "#01",
+   "kind": "screen",
+   "section": "Break it down",
+   "cut": false,
+   "hold": 2.5,
+   "card": "Break down the problem",
+   "vo": "First, let's break down the problem:",
+   "role": null,
+   "layout": "S2",
+   "sub": null,
+   "was": null,
+   "why": null,
+   "flags": [
+    "Koshiqa home at 0 steps (recording 09.39.37, 0:00.5), with a ring on the 0. Member avatar blurred."
+   ],
+   "image": "screens/HV-ZeroSteps/01.png",
+   "w": 576,
+   "h": 1350
+  },
+  {
+   "n": "#02",
+   "kind": "screen",
+   "section": "Break it down",
+   "cut": false,
+   "hold": 3.0,
+   "card": "Steps in Google Fit?",
+   "vo": "Are you getting steps in your Google Fit?",
+   "role": null,
+   "layout": "S2",
+   "sub": null,
+   "was": "1. Are you getting steps in your Google Fit",
+   "why": "Dropped the \"1.\" (there's no \"2.\") and added the question mark so it's voiced as a question.",
+   "flags": [
+    "Google Fit home (recording 09.39.44, 0:27.8). The big 0 on this screen is Heart Points; steps are the 1,040 under it. The ring goes on 1,040 so viewers don't read the 0 as steps. Account initial blurred."
+   ],
+   "image": "screens/HV-ZeroSteps/02.png",
+   "w": 576,
+   "h": 1350
+  },
+  {
+   "n": "#03",
+   "kind": "screen",
+   "section": "If yes: check Koshiqa",
+   "cut": false,
+   "hold": 12.5,
+   "card": "Yes? Check your email",
+   "vo": "If yes, then it is very simple. Below your step graph, you would be getting your email id - please see if this is matching with your Google Fit email Id.",
+   "role": null,
+   "layout": "S2",
+   "sub": null,
+   "was": null,
+   "why": null,
+   "flags": [
+    "⚠ Where the email is: your call. The script says the email is below your step graph, but on today's Android home (recording 09.39.37, 0:07–0:09) the step graph is followed by \"Good to see you…/Syncing\" and \"Torty's reminders\". No email shows there. The recording shows it in Profile → Account Settings → Google Fit Account (this screen, with \"Change Email-id\"). The older iPhone home did show \"Email Address … Change\" under the graph (Video \"How to Start Steps\", last slide). Choose one: (a) change the line to something like \"In Account Settings, under Google Fit Account, you'll see your email id\", or (b) send a recording of the home screen with the email under the graph, if it still appears there in some state. The line is kept as written for now.",
+    "Email blurred; ring on the email line."
+   ],
+   "image": "screens/HV-ZeroSteps/03.png",
+   "w": 576,
+   "h": 1350
+  },
+  {
+   "n": "#04",
+   "kind": "screen",
+   "section": "If yes: check Koshiqa",
+   "cut": false,
+   "hold": 2.5,
+   "card": "Not matching? Tap Change",
+   "vo": "If not, just click on change",
+   "role": null,
+   "layout": "S2",
+   "sub": null,
+   "was": null,
+   "why": null,
+   "flags": [
+    "Same screen; the cursor taps Change Email-id on \"change\". The button spans the full width at the bottom, so Torty sits this one out."
+   ],
+   "image": "screens/HV-ZeroSteps/04.png",
+   "w": 576,
+   "h": 1350
+  },
+  {
+   "n": "#05",
+   "kind": "screen",
+   "section": "If yes: check Koshiqa",
+   "cut": false,
+   "hold": 2.5,
+   "card": "Pick the right one",
+   "vo": "and select the right email id.",
+   "role": null,
+   "layout": "S2",
+   "sub": null,
+   "was": null,
+   "why": null,
+   "flags": [
+    "Mockup at build: this chooser has a black/dark top in the recording, so it gets rebuilt as a coded mockup (design.md Don'ts). The mockup uses made-up, neutral accounts (e.g. you@gmail.com), which also keeps real names and emails out. The real list is blurred here."
+   ],
+   "image": "screens/HV-ZeroSteps/05.png",
+   "w": 576,
+   "h": 1350
+  },
+  {
+   "n": "card",
+   "kind": "card",
+   "section": "If yes: check Koshiqa",
+   "cut": false,
+   "hold": 8.0,
+   "card": "Email matches? · 1 Uninstall Koshiqa · 2 Install it again · 3 Set it up once",
+   "vo": "If the email id is also matching, then please uninstall Koshiqa app, install it again and then set it once",
+   "role": null,
+   "layout": "P1",
+   "sub": null,
+   "was": null,
+   "why": null,
+   "flags": [
+    "No screen for this step: the recordings don't show uninstalling Koshiqa (it differs by phone), so it's a numbered pointer slide (P1), with the points popping in as they're said.",
+    "Wording: \"set it once\" probably means \"set it up once\". It's voiced as written unless you change it."
+   ]
+  },
+  {
+   "n": "#06",
+   "kind": "screen",
+   "section": "If yes: check Koshiqa",
+   "cut": false,
+   "hold": 5.5,
+   "card": "Allow activity access",
+   "vo": "and this time make sure you give the necessary activity permissions to the app",
+   "role": null,
+   "layout": "S2",
+   "sub": null,
+   "was": null,
+   "why": null,
+   "flags": [
+    "\"Allow koshiqa to access your physical activity?\" during setup (recording 09.39.37, 0:02.8); the cursor taps Allow on \"permissions\"."
+   ],
+   "image": "screens/HV-ZeroSteps/06.png",
+   "w": 576,
+   "h": 1350
+  },
+  {
+   "n": "#07",
+   "kind": "screen",
+   "section": "If yes: check Koshiqa",
+   "cut": false,
+   "hold": 3.0,
+   "card": "Count your steps",
+   "vo": "so that we can count your steps.",
+   "role": null,
+   "layout": "S2",
+   "sub": null,
+   "was": null,
+   "why": null,
+   "flags": [
+    "The payoff: Koshiqa home with 1,040 steps after setup (0:07.4), ringed on \"steps\". Avatar blurred."
+   ],
+   "image": "screens/HV-ZeroSteps/07.png",
+   "w": 576,
+   "h": 1350
+  },
+  {
+   "n": "#08",
+   "kind": "screen",
+   "section": "If no: fix Google Fit",
+   "cut": false,
+   "hold": 4.0,
+   "card": "No? Uninstall Google Fit",
+   "vo": "If no, then let's fix this first. Uninstall Google Fit,",
+   "role": null,
+   "layout": "S2",
+   "sub": null,
+   "was": null,
+   "why": null,
+   "flags": [
+    "Google Fit's Play Store page with Uninstall (recording 09.39.44, 0:11.6); the cursor taps it on \"Uninstall\".",
+    "Mockup at build: the Play Store screens (this one and the next) have a dark top (the Play Store page behind the sheet), so they get rebuilt as coded mockups that copy the sheet as recorded."
+   ],
+   "image": "screens/HV-ZeroSteps/08.png",
+   "w": 576,
+   "h": 1350
+  },
+  {
+   "n": "#09",
+   "kind": "screen",
+   "section": "If no: fix Google Fit",
+   "cut": false,
+   "hold": 2.0,
+   "card": "Install it again",
+   "vo": "Install it again",
+   "role": null,
+   "layout": "S2",
+   "sub": null,
+   "was": null,
+   "why": null,
+   "flags": [
+    "The same sheet with Install (0:07.6); the cursor taps it on \"Install\". Mockup at build (dark top)."
+   ],
+   "image": "screens/HV-ZeroSteps/09.png",
+   "w": 576,
+   "h": 1350
+  },
+  {
+   "n": "#10",
+   "kind": "screen",
+   "section": "If no: fix Google Fit",
+   "cut": false,
+   "hold": 7.0,
+   "card": "Give all permissions",
+   "vo": "and please make sure you give all the necessary permissions so that it can count your steps.",
+   "role": null,
+   "layout": "S2",
+   "sub": null,
+   "was": null,
+   "why": null,
+   "flags": [
+    "\"Allow Fit to access your physical activity?\" over \"Track your activities\" (0:24.1); the cursor taps Allow. This one screen shows both permissions (activity tracking and the Allow pop-up), so the \"Turn on\" screen isn't a separate slide."
+   ],
+   "image": "screens/HV-ZeroSteps/10.png",
+   "w": 576,
+   "h": 1350
+  },
+  {
+   "n": "card",
+   "kind": "card",
+   "section": "P.S. Smartwatch",
+   "cut": false,
+   "hold": 12.5,
+   "card": "Using a smartwatch? · Pair with Google Fit · Check your watch's guide",
+   "vo": "P.S. If you are using a smartwatch, please connect your smartwatch to Google Fit. Read up a guide on the internet on how to pair for your watch brand and model.",
+   "role": null,
+   "layout": "P2",
+   "sub": null,
+   "was": "P.S: If you are using a smartwatch, please connect your smartwatch to Google Fit (read up a guide on the internet on how to pair for your watch brand and model).",
+   "why": "The bracketed part becomes its own sentence, so it's voiced naturally. Same words.",
+   "flags": [
+    "\"P.S.\" out loud: the voice will say \"P S\". If that sounds odd, a spoken alternative is \"One more thing:\". Kept as written for now.",
+    "No screen: watches pair differently by brand, so it's an icon pointer slide (P2)."
+   ]
+  },
+  {
+   "n": "card",
+   "kind": "card",
+   "section": "P.S. Smartwatch",
+   "cut": false,
+   "hold": 3.5,
+   "card": "Steps flow in",
+   "vo": "Once done, your steps will automatically flow into Koshiqa",
+   "role": null,
+   "layout": "F2",
+   "sub": null,
+   "was": null,
+   "why": null,
+   "flags": [
+    "Closing card: Torty happy. It uses the script's last line, so no new words are added."
+   ]
+  }
+ ]
+}

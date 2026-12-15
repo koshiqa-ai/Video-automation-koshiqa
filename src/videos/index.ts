@@ -10,8 +10,9 @@ import { REST_CARD_HOW } from "./rest-card-how";
 import { BOOSTER_CARD } from "./booster-card";
 import { CAPPING_CARD } from "./capping-card";
 import { REFERRAL_MISSION } from "./referral-mission";
+import { ZERO_STEPS } from "./zero-steps";
 import { VOICE_SAMPLES } from "./voice-sample";
 import type { HelpVideoSpec } from "./types";
 
-export const VIDEOS: HelpVideoSpec[] = [JOIN_CONTEST, START_STEPS, STEPS_FAQ, HOW_STEPS_SYNC, REST_CARD, REST_CARD_HI, REST_CARD_WHEN, REST_CARD_HOW, BOOSTER_CARD, CAPPING_CARD, REFERRAL_MISSION, ...VOICE_SAMPLES];
+export const VIDEOS: HelpVideoSpec[] = [JOIN_CONTEST, START_STEPS, STEPS_FAQ, HOW_STEPS_SYNC, REST_CARD, REST_CARD_HI, REST_CARD_WHEN, REST_CARD_HOW, BOOSTER_CARD, CAPPING_CARD, REFERRAL_MISSION, ZERO_STEPS, ...VOICE_SAMPLES];
 export const findVideo = (id: string) => VIDEOS.find((v) => v.id === id);

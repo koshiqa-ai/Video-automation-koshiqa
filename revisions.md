@@ -14,6 +14,21 @@ Entry format:
 
 ---
 
+## 2026-12-16 · HV-ZeroSteps · Spec, mockups, stills checked; one Tara take generated
+- **Asked:** "build it". Wording settled with the team: the email line becomes "In Account Settings, under Google Fit Account, you'll see your email id"; "set it once" → "set it up once"; "P.S." → "One more thing:".
+- **Changed:**
+  - `src/videos/zero-steps.ts` (new, 14 slides: F1 intro, 10 × S2, P1, P2, F2), registered in `index.ts`.
+  - `src/screens/zero-steps-screens.tsx` (new): `account-chooser` (Google's chooser over Account Settings, light scrim, made-up accounts "Your Name"/"Family") and `play-store-fit` (Google Fit's Play Store page, `installed` → Uninstall/Open, else Install), with art cropped from the recordings (`art-koshiqa-logo`, `art-google-fit`, `art-fit-screens`: Google Fit's own store screenshots). Registered in `SCREENS`.
+  - `src/screens/ui.tsx`: `watch` and `book` line icons (P2).
+  - `scripts/prep-zero-steps-screens.py`: writes the video screens; avatars replaced by neutral placeholders (grey person / green "Y") instead of a blur; the Allow Fit screen taken at 0:23.5, before the recorder's touch circle lands on "Allow".
+  - `storyboards/HV-ZeroSteps.html` + `work/HV-ZeroSteps/storyboard.json`: the three wording changes recorded (was / why); headlines shortened.
+- **Why / decisions (from the stills):**
+  - Headlines that wrapped to two lines were shortened: "Break it down", "Tap Change", "Uninstall Google Fit", P2 heading "Smartwatch?".
+  - No Torty on the two Allow pop-ups (they span both bottom corners) or on Tap Change.
+  - No zoom on the email slide: the email is blurred, so a zoom shows only the blur; the ring stays.
+- **Voice:** one Tara take (stability 0, eleven_v4), the whole script as one prompt, 516 credits, flow `Dz6Bnyq2uzZtpw0aO4hE` node "Zero Steps (EN) · Tara, stability 0". Waiting for the team to download and attach it.
+- **Open:** "Koshiqa" is said once (last line) and the pronunciation pick (A/B/C test, 2026-11-25) is still open, so it's voiced as written.
+
 ## 2026-12-16 · HV-ZeroSteps · Storyboard for review (stuck at zero steps)
 - **Asked:** "make the video using /koshiqa-help-video" from the team's Zero Steps script and two Android screen recordings (WhatsApp copies, 2026-12-15 09.39.37 = Koshiqa, 09.39.44 = Google Fit).
 - **Changed:**
