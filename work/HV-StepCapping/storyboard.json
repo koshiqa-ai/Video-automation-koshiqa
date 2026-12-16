@@ -1,0 +1,136 @@
+{
+ "title": "Step Capping · Why can I only see 15,000 in the contest?",
+ "type": "explainer",
+ "subtitle": "Step capping: why we cap, what the cap is, where the full count still shows · script from the team (word for word) · Android recording 2026-12-16 16.53.48 (Home → Medal Contest → 60 Days Consistency Calendar) · 11 slides · voice: Tara, stability 0, one take after approval",
+ "beats": [
+  {
+   "n": "card",
+   "section": "Hook",
+   "layout": "F1",
+   "card": "18,000 steps today?",
+   "vo": "“I did 18,000 steps today. Why can I only see 15,000 in the contest?” That’s step capping. Let me tell you why we do that.",
+   "flags": [
+    "<b>Type: explainer.</b> The script is mostly <i>why</i>: the story behind the cap, the rule (15,000 a day in the 60-day challenge), and where the full count still shows. There's nothing to tap, so it isn't a walkthrough, and it's one question, so it isn't an FAQ.",
+    "<b>F1 intro:</b> the headline follows the voice in four beats: \"18,000 steps today?\" (Torty <code>confused</code>) → \"Why only 15,000?\" on \"Why\" (<code>worried</code>) → \"That's step capping\" on \"That's\" (<code>smile</code>) → \"Here's why\" on \"Let me\" (<code>thinking</code>).",
+    "<b>No day card in the intro.</b> The intro card can only lift a day <i>up</i> (grey → green, with confetti); a capped day goes <i>down</i>, and confetti would be the wrong mood. The real calendar with the gold 15,000 comes later (slide 9). If you'd like the card here, e.g. Day 15 at 18,078 turning into a gold 15,000 with no confetti, say so and I'll add it as a new intro option.",
+    "<b>The quote and the answer are one voice</b> (Tara): the member's question, then the reply. Same as Video 7.",
+    "<b>Length: about 77–82 s</b> (estimate at Tara's pace, 192 words, plus the short holds after the ring and the end card). That's a little over the 75 s explainer guideline. I've kept every word; if it runs long, the easiest trims are \"Fifty thousand. On day one.\" (~2 s) or a slightly faster read (speed 1.05).",
+    "<b>Scene types (5):</b> C1, E12, E7, E14 and C3, plus the F1/F2 cards and two phone slides. No scene runs twice in a row.",
+    "<b>Voice:</b> Tara, stability 0, eleven_v4. The whole script goes out as one take, generated once, after you approve the wording."
+   ]
+  },
+  {
+   "n": "card",
+   "section": "Why we cap",
+   "layout": "C1",
+   "card": "50,000 steps",
+   "vo": "On the very first day of our first contest at Koshiqa, one lady did 50,000 steps just to get to the top of the leaderboard. Fifty thousand. On day one.",
+   "flags": [
+    "<b>C1</b> (one striking number): eyebrow \"OUR FIRST CONTEST\", <b>50,000</b> counting up in big white type with \"steps\" in mint, label \"to top the leaderboard\".",
+    "At build I'll time the count-up to \"50,000\" in the voice (today C1 counts up as the slide starts).",
+    "\"Koshiqa\" is said once here; it's voiced as written until the pronunciation test (2026-11-25) is decided."
+   ]
+  },
+  {
+   "n": "card",
+   "section": "Why we cap",
+   "layout": "E12",
+   "card": "Day one",
+   "vo": "She ended up with blisters on her feet but we learnt the lesson too.",
+   "flags": [
+    "<b>E12</b> (a short list): heading \"Day one\", then \"Blisters on her feet\" and \"A lesson for us too\" land as they're spoken."
+   ]
+  },
+  {
+   "n": "card",
+   "section": "Why we cap",
+   "layout": "E7",
+   "card": "Is this what we want people to do?",
+   "vo": "I remember thinking, is this what we want people to do?",
+   "flags": [
+    "<b>E7</b> (the key message): \"Is this what we / want people to do?\", with a question-mark icon above.",
+    "\"I remember thinking\" is in the founder's voice, read by Tara, as in the Referral video. Fine as is?"
+   ]
+  },
+  {
+   "n": "card",
+   "section": "Why we cap",
+   "layout": "E14",
+   "card": "A habit to keep up",
+   "vo": "We wanted people to build a habit they could keep up.",
+   "flags": [
+    "<b>E14</b> (a week, a habit): \"A habit to keep up\" with a line drawing into seven days of uneven humps (some days high, some low: a habit, not a race). The heights are illustrative."
+   ]
+  },
+  {
+   "n": "card",
+   "section": "Why we cap",
+   "layout": "C3",
+   "card": "Race each other?",
+   "vo": "And we realised, right there on the first day, that the contest was making people feel like they had to race each other. So we added a daily cap.",
+   "flags": [
+    "<b>C3</b> (wrong way vs right way): headline \"Race each other?\". The dark ✗ card \"A race · 50,000 on day one\" comes in on \"race\", then the cream ✓ card \"A daily cap · A habit you keep up\" on \"daily cap\".",
+    "\"So we added a daily cap.\" is joined to this slide: on its own it's about 1.5 s, too short for a scene, and it's the answer to the race."
+   ]
+  },
+  {
+   "n": "card",
+   "section": "How it works",
+   "layout": "C1",
+   "card": "15,000 a day, max",
+   "vo": "In our 60-day consistency challenge, on any given day, a maximum of 15,000 steps goes towards that total.",
+   "was": "In our 60-day consistency challenge,on any given day, a maximum of 15,000 steps goes towards that total.",
+   "why": "Added the missing space after the comma; no change to the words.",
+   "flags": [
+    "<b>C1</b>: eyebrow \"60-DAY CHALLENGE\", <b>15,000</b> \"steps\", label \"max per day\".",
+    "Matches Video 5 (\"Every day, the contest counts up to 15,000 steps\")."
+   ]
+  },
+  {
+   "n": "#01",
+   "section": "How it works",
+   "layout": "S2",
+   "card": "Your step record",
+   "vo": "So if you did 18,000 today, you’ll still see all 18,000 in your personal step record in the app.",
+   "image": "01.png",
+   "flags": [
+    "Koshiqa home, Wed 16: <b>18,078</b> steps (recording 0:03.5), with a ring on the number on \"personal\". The member's avatar is replaced by a neutral placeholder.",
+    "The script rounds to 18,000; the screen shows 18,078. Fine as is?"
+   ]
+  },
+  {
+   "n": "#02",
+   "section": "How it works",
+   "layout": "S2",
+   "card": "15,000 in the contest",
+   "vo": "In the contest, you’ll see 15,000.",
+   "image": "02.png",
+   "flags": [
+    "The 60 Days Consistency Calendar (recording 0:17.2). The phone zooms in on <b>day 15</b> (gold, 15,000) on \"contest\", and it's ringed on \"15,000\".",
+    "⚠ <b>Please confirm:</b> I've read day 15 as <i>today</i>, the same day as the 18,078 on Home (the contest says Day 15/60 and Home shows Wed 16), and the gold note as the app's look for a capped day. If day 15 is a different day, the two screens tell different stories and I'll need a matching pair.",
+    "<b>Mockup:</b> this screen's top is dark (black header), so in the video it's rebuilt as a light coded mockup in the same style as the Rest Card calendar, with this calendar's real days 1–20 (6,490 avg, day 15 gold) and no greeting. Torty's greeting here names the member, so it's blurred in this preview.",
+    "The slide holds at least 4 s so the ring has time to land after a short line."
+   ]
+  },
+  {
+   "n": "card",
+   "section": "Close",
+   "layout": "E7",
+   "card": "Tomorrow, show up again",
+   "vo": "And then tomorrow, you get to show up again and do what feels right for you.",
+   "flags": [
+    "<b>E7</b>: \"Tomorrow, show up again / do what feels right\", the second line boxed, with a steps icon above."
+   ]
+  },
+  {
+   "n": "card",
+   "section": "Close",
+   "layout": "F2",
+   "card": "Consistency beats intensity?",
+   "vo": "Did we take the right call? Do you also feel consistency beats intensity?",
+   "flags": [
+    "<b>F2</b>: Torty (<code>wink</code>) on top, \"Consistency beats intensity?\" below. The video ends on the question, as the script does."
+   ]
+  }
+ ]
+}

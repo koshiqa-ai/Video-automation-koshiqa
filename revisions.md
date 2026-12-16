@@ -14,6 +14,22 @@ Entry format:
 
 ---
 
+## 2026-12-17 · HV-StepCapping · Storyboard for review (why can I only see 15,000 in the contest?)
+- **Asked:** "use /koshiqa-help-video to generate the video" from the team's Step Capping script and one silent Android recording (WhatsApp copy, 2026-12-16 16.53.48, 19.5 s: Home 18,078 → Madhya Pradesh Medal Contest, Day 15/60 → 60 Days Consistency Calendar, day 15 gold 15,000).
+- **Changed:**
+  - New `scripts/prep-step-capping-screens.py`: 01 Home at 18,078 (0:03.5) with the neutral avatar placeholder (HV-ZeroSteps style), also copied to `public/screens/HV-StepCapping/01.png`; 02 the calendar (0:17.2) with Torty's greeting blurred (it names the member), storyboard only; 03 the contest page (spare).
+  - `work/HV-StepCapping/storyboard.json` + `01–02.png`; `storyboards/HV-StepCapping.html` (11 beats, ~77 s estimate).
+- **Why / decisions:**
+  - **Type: explainer.** The script is the why of the cap (the 50,000-step story), the rule (15,000 a day in the 60-day challenge) and where the full count still shows, with nothing to tap.
+  - Plan: F1 intro (4 headline beats) → C1 50,000 → E12 day one → E7 "is this what we want?" → E14 a habit to keep up → C3 a race ✗ / a daily cap ✓ → C1 15,000 max per day → S2 Home 18,078 (ring) → S2 calendar (zoom, then ring on day 15's gold 15,000) → E7 show up again → F2 "Consistency beats intensity?". Five scene types, none back to back; no section cards (as in Videos 4–5).
+  - Script kept word for word (one missing space after a comma fixed). "So we added a daily cap." joined to the C3 slide (too short alone).
+  - No day card in the intro: the F1 lift only goes up (grey → green, confetti), and a capped day goes down. Offered as a new option if the team wants it.
+  - The calendar's top is dark → light coded mockup at build (Rest Card calendar style), with this calendar's real days 1–20 (6,490 avg, day 15 gold), no greeting.
+  - The recording, raw frames and the spare contest frame aren't committed: they show the member's name.
+- **Flags:** day 15 = today (the 18,078 day) and gold = a capped day, to confirm; 18,000 (script) vs 18,078 (screen); length ~77–82 s vs the 75 s guideline; "I remember thinking" voiced by Tara; "Koshiqa" pronunciation (said once); C1 count-up to be timed to the spoken number at build.
+
+---
+
 ## 2026-12-16 · HV-ZeroSteps · Tara take in, split per slide, final render (70.9 s)
 - **Asked:** the team attached the take (`ElevenLabs_audio_elevenlabs-v4_Hello_Hello__He_2026-12-15T20_17_03.mp3`, 62.6 s, −27.8 LUFS), stored as `work/HV-ZeroSteps/vo-full-tara-s0.mp3`.
 - **Changed:**
