@@ -1,0 +1,146 @@
+{
+  "title": "Referral · Video 2 · The Torty Referral Contest (how referral works)",
+  "type": "walkthrough",
+  "subtitle": "Referral Script 2 (\"User's Story\") word for word, plus drafted how-to lines (marked ✎) taken from the app's own screens · screens from both referral recordings (WhatsApp videos, 2026-12-15) · 12 slides, about 65–70 s · voice: Tara, stability 0, one take after approval",
+  "beats": [
+    {
+      "n": "photo",
+      "section": "Liked this?",
+      "layout": "S2 (photo)",
+      "card": "Liked this T-shirt?",
+      "vo": "Liked this T-shirt? Stepping with your Tribe: a 100% pure cotton T-shirt.",
+      "was": "Liked this Tshirt? / Stepping with your Tribe, a 100% pure cotton Tshirt",
+      "why": "\"Tshirt\" spelled \"T-shirt\" so the voice reads it right; a colon after \"Tribe\" for the pause.",
+      "flags": [
+        "<b>Type: walkthrough with Script 2's hook as the opening.</b> After the announcement the video teaches one task: how to refer a friend (where the page is, how to share, what happens next). The hook (three rewards, Torty's vision, the announcement) replaces the usual F1 card. <b>Alternative:</b> split it in two: a ~20 s teaser (hook + announcement) and a ~40 s walkthrough. Your call.",
+        "<b>Length: about 65–70 s</b>, well over the 30–40 s walkthrough guideline, because of the hook and the two ways in. Splitting as above, or dropping the Profile route (slides 8–9, ~6 s), would shorten it.",
+        "<b>Opens straight on the product</b>, as the script's hook, with no opening card.",
+        "<b>Needs the product photo</b> (the Torty T-shirt). design.md has no photo layout, so the photo sits inside the phone frame like a screen, with the question as the headline. If you'd rather have a full-size photo card, that's a design-system change.",
+        "<b>Speaker:</b> the script is in Torty's voice (\"my vision\", \"I need your help\"). The voice stays Tara (the project voice) and Torty is on screen. Tell me if Torty should get a voice of his own.",
+        "<b>New phrase:</b> \"Stepping with your Tribe\" is said as written. Is it the T-shirt's slogan?"
+      ]
+    },
+    {
+      "n": "photo",
+      "section": "Liked this?",
+      "layout": "S2 (photo)",
+      "card": "Liked this bag?",
+      "vo": "Liked this cool Decathlon bag? The most stylish, compact, waterproof, high-quality bag.",
+      "flags": [
+        "<b>Needs the product photo</b> (the Decathlon bag). Torty peeks from the other side on each product slide."
+      ]
+    },
+    {
+      "n": "photo",
+      "section": "Liked this?",
+      "layout": "S2 (photo)",
+      "card": "Liked this watch?",
+      "vo": "Liked this cool Noise smartwatch? Let me tell you how you can get this.",
+      "was": "Liked this cool Noise Smartwatch? / Let me tell you how you can get this….",
+      "why": "The script gives no description for the watch, so its slide carries the next line too.",
+      "flags": [
+        "<b>Needs the product photo</b> (the Noise smartwatch). The script has no description line for the watch (the T-shirt and bag have one). Add one, or keep it as is?"
+      ]
+    },
+    {
+      "n": "card",
+      "section": "My vision",
+      "layout": "E7",
+      "card": "I need your help",
+      "vo": "You know my vision: a Fit and a Green India. And I know, I can't do it alone. I need your help.",
+      "flags": [
+        "<b>E7</b> (the key message): \"A Fit & Green India\" / \"I need your help\", with \"your help\" boxed, the <code>heart</code> icon and Torty <code>determined</code>."
+      ]
+    },
+    {
+      "n": "#03",
+      "section": "The Torty Referral Contest",
+      "layout": "S2",
+      "card": "Torty Referral Contest",
+      "vo": "Announcing the Torty Referral Contest. Let me explain you how referral works.",
+      "image": "03.png",
+      "flags": [
+        "<b>Name first</b> (<code>titleFirst</code>): \"Torty Referral Contest\" alone, then the referral page rises under it (\"Hey, your referral journey begins!\"). From the referral recording, 0:32; code blurred.",
+        "<b>The name</b>: the app calls it \"your referral journey\" and \"Become a Partner\"; \"Torty Referral Contest\" doesn't appear in the app. OK to use as the campaign name?",
+        "<b>\"Let me explain you\"</b>: voiced as written (as in the Capping Card video). Say if you want \"Let me explain how referral works\"."
+      ]
+    },
+    {
+      "n": "#04",
+      "section": "Find it",
+      "layout": "S2",
+      "card": "Explore Koshiqa",
+      "vo": "✎ On Home, scroll to Explore Koshiqa and tap View More.",
+      "image": "04.png",
+      "flags": [
+        "<b>✎ Drafted</b> from the recording (Home → Explore Koshiqa → View More, 0:13). Script 2 stops at \"how referral works\", so this line and every ✎ line after it are mine, built from the app's own screens. Please check or rewrite them.",
+        "Tap on <b>View More</b>. The \"Love letters for Torty\" member photos are blurred, the recorder's circle and tab are removed, and the card edge under the top bar is cleaned. Torty peeks from the left (the tap is on the right)."
+      ]
+    },
+    {
+      "n": "#05",
+      "section": "Find it",
+      "layout": "S2",
+      "card": "Invite Friends",
+      "vo": "✎ Then tap Invite Friends.",
+      "image": "05.png",
+      "flags": [
+        "Tap on <b>Invite Friends</b> (Consistency Circle, 0:25). Torty peeks from the right."
+      ]
+    },
+    {
+      "n": "#06",
+      "section": "Find it",
+      "layout": "S2",
+      "card": "Or: your Profile",
+      "vo": "✎ Or open your Profile and tap the settings icon.",
+      "image": "06.png",
+      "flags": [
+        "<b>The second way in</b>, from the short recording: Profile, then the gear at the top right (0:08). The name, gender and age are blurred; the cartoon avatar stays.",
+        "The recording doesn't show how the Profile was opened from Home (probably the photo at the top left). I've said \"open your Profile\". Tell me if there's a better instruction."
+      ]
+    },
+    {
+      "n": "#07",
+      "section": "Find it",
+      "layout": "S2",
+      "card": "Your Referrals",
+      "vo": "✎ In Account Settings, tap Your Referrals.",
+      "image": "07.png",
+      "flags": [
+        "Tap on <b>Your Referrals</b> (Account Settings, 0:13)."
+      ]
+    },
+    {
+      "n": "#08",
+      "section": "Share and earn",
+      "layout": "S2",
+      "card": "Share your code",
+      "vo": "✎ Share your referral code with friends on WhatsApp. Your friend gets 500 Koins, and you get 1,000.",
+      "image": "08.png",
+      "flags": [
+        "The same cleaned referral page as Video 1 (0:38), with the code blurred. <b>Ring</b> on the WhatsApp button on \"WhatsApp\". 500 and 1,000 are from the app (\"Your friend gets 500 / You get 1,000\")."
+      ]
+    },
+    {
+      "n": "card",
+      "section": "Share and earn",
+      "layout": "C4",
+      "card": "How it works",
+      "vo": "✎ Your friend joins a contest and finishes a 3-day streak. Within 24 hours, you both get rewarded.",
+      "flags": [
+        "<b>C4</b> (A → B → C): \"Join a contest\" → \"3-day streak\" → \"Both rewarded\", each landing as it's said. It's the app's \"How does it work?\" section (\"Your friend completes 2 steps: join a contest, finish a 3-day streak… you'll both get your referral bonus within 24 hours\"), shown as a scene rather than a screenshot."
+      ]
+    },
+    {
+      "n": "card",
+      "section": "Close",
+      "layout": "F2",
+      "card": "India's 10,000 step app",
+      "vo": "✎ Koshiqa. India's 10,000 step app.",
+      "flags": [
+        "<b>✎ Drafted</b>: Script 2 has no ending, so this reuses Video 1's closing line. Or should it end on a call to action from you (e.g. \"Invite your tribe today\")?"
+      ]
+    }
+  ]
+}

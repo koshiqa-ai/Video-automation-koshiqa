@@ -58,6 +58,25 @@ Entry format:
 
 ---
 
+## 2026-12-17 · HV-ReferralContest · Referral Video 2 (Script 2, "User's Story") storyboard for review
+- **Asked:** "there were two videos for it" (Script 2 is the second referral video; the second recording, Profile → Your Referrals, wasn't used in Video 1).
+- **Changed:**
+  - New `scripts/prep-referral-contest-screens.py` → `work/HV-ReferralContest/03–08.png`:
+    - 03 referral page top (Rec A 0:31.9), code blurred.
+    - 04 Home → Explore Koshiqa → View More (Rec A 0:13.6). Member photos blurred, with the round Habit button restored. The recorder's circle is removed from the View More tile, whose corner is rebuilt by mirroring its top corner. A sliver of the card above was filled.
+    - 05 Explore → Invite Friends (Rec A 0:25.1).
+    - 06 Profile → settings (Rec B 0:08.5), name, gender and age blurred.
+    - 07 Account Settings → Your Referrals (Rec B 0:13.4).
+    - 08 = HV-Referral's 05.
+    - All frames: recorder tab inpainted, nav bar cut.
+  - `work/HV-ReferralContest/storyboard.json`, `storyboards/HV-ReferralContest.html`: 12 beats, ~65–70 s.
+- **Why / decisions:**
+  - **Type: walkthrough** (how to refer a friend), opened by Script 2's hook (three products, Torty's vision, the announcement) in place of an F1 card. The alternative of splitting it into a teaser plus a walkthrough is offered.
+  - Script 2 stops at "Let me explain you how referral works", so the how-to lines are **drafted from the app's own screens** and marked ✎ for the team: the two ways in, share on WhatsApp with 500 / 1,000, and C4 join a contest → 3-day streak → both rewarded within 24 hours. The F2 line reuses Video 1's close.
+- **Flags:** product photos needed for slides 1–3 (no photo layout; the photo sits in the phone frame); length vs the walkthrough guideline; "Torty Referral Contest" isn't a name used in the app; "Let me explain you" voiced as written; Tara voices Torty's first-person lines; "Stepping with your Tribe" slogan?; no description line for the watch; how the Profile is opened from Home.
+
+---
+
 ## 2026-12-16 · HV-Referral · Tara take in, split per slide, final render (74.4 s)
 - **Asked:** the team attached the take (`ElevenLabs_audio_elevenlabs-v4_If_youve_stepp_2026-12-15T20_15_34.mp3`, 68.8 s, −26.8 LUFS), stored as `work/HV-Referral/vo-full-tara-s0.mp3`.
 - **Changed:**
