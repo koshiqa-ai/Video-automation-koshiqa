@@ -85,7 +85,7 @@ const toLS = (spec: HelpVideoSpec, v0: VideoSlide, i: number, voSec: number, mar
     case "A":
       return { ...base, kind: "answer", peek: undefined, answer: { sub: v.sub ?? "", pose: v.pose ?? "smile" } };
     case "C1":
-      return { ...base, kind: "c-number", number: v.number };
+      return { ...base, kind: "c-number", number: v.number && { ...v.number, at: at(v.number.atWord, 0.3) } };
     case "C2":
     case "C4":
       return { ...base, kind: v.code === "C2" ? "c-trio" : "c-flow", nodes: v.items, nodeTimes: itemTimes };

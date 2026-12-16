@@ -90,24 +90,25 @@ const NumberSlide: React.FC<{ s: S }> = ({ s }) => {
   const f = useCurrentFrame();
   const N = LS.cNumber;
   const n = s.number!;
-  const t = interpolate(f, [fr(0.3), fr(1.3)], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
+  const t0 = n.at ?? 0.3; // the count-up lands with its word (C1 atWord)
+  const t = interpolate(f, [fr(t0), fr(t0 + 1)], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
   const dec = n.decimals ?? 0;
   const v = (n.value * t).toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec });
   // fit the number + unit to the frame width (720 px for the value at 320 px tall ≈ 4 digits)
   const full = `${n.prefix ?? ""}${n.value.toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec })}`;
   const unitW = n.unit ? n.unit.length * 0.62 * N.unitSize + 18 : 0;
   const vSize = Math.min(N.valueSize, Math.floor((940 - unitW) / (0.6 * full.length)));
-  const land = usePop(1.3, { damping: 9, stiffness: 200 });
+  const land = usePop(t0 + 1, { damping: 9, stiffness: 200 });
   return (
     <AbsoluteFill>
       <Backdrop />
       <Glow cy={N.valueTop + 170} />
       {s.title && <Line text={s.title.toUpperCase()} top={N.eyebrowTop} size={38} color={GREEN.mint} weight={700} at={0.05} />}
-      <div style={{ position: "absolute", left: 0, right: 0, top: N.valueTop, display: "flex", justifyContent: "center", alignItems: "baseline", gap: 18, fontFamily: "Poppins", fontWeight: 800, color: "#fff", scale: String(1 + 0.06 * land * (1 - land)) }}>
+      <div style={{ position: "absolute", left: 0, right: 0, top: N.valueTop, display: "flex", justifyContent: "center", alignItems: "baseline", gap: 18, fontFamily: "Poppins", fontWeight: 800, color: "#fff", scale: String(1 + 0.06 * land * (1 - land)), opacity: interpolate(f, [fr(t0) - 6, fr(t0)], [0, 1], clamp) }}>
         <span style={{ fontSize: vSize, lineHeight: 1, letterSpacing: "-0.03em" }}>{n.prefix}{v}</span>
         {n.unit && <span style={{ fontSize: N.unitSize, color: GREEN.mint }}>{n.unit}</span>}
       </div>
-      <Line text={n.label} top={N.labelTop} size={N.labelSize} at={1.0} />
+      <Line text={n.label} top={N.labelTop} size={N.labelSize} at={t0 + 0.7} />
       {s.peek && <TortyPeek expr={s.peek.expr} side={s.peek.side} />}
     </AbsoluteFill>
   );

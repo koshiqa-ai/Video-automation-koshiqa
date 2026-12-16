@@ -4,6 +4,7 @@
 import React from "react";
 import { PowerCard, RestCalendar, RestCalendarTop } from "./rest-card-screens";
 import { AccountChooser, PlayStoreFit } from "./zero-steps-screens";
+import { CapCalendar } from "./step-capping-screens";
 import { Img, interpolate, staticFile } from "remotion";
 import { APP } from "../theme/themes";
 import {
@@ -636,6 +637,7 @@ export const SCREENS: Record<string, React.FC<ScreenProps & Record<string, any>>
   "power-card": PowerCard,
   "account-chooser": AccountChooser,
   "play-store-fit": PlayStoreFit,
+  "cap-calendar": CapCalendar,
   "health-permissions": HealthPermissions,
   battery: Battery,
   "home-sync": HomeSync,

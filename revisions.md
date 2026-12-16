@@ -14,6 +14,28 @@ Entry format:
 
 ---
 
+## 2026-12-17 · HV-StepCapping · Tara take in, split per slide, final render (73.4 s)
+- **Asked:** the team attached the take (`ElevenLabs_audio_elevenlabs-v4__I_did_18_000_s_2026-12-16T20_16_00.mp3`, 66.7 s, −28.7 LUFS), stored as `work/HV-StepCapping/vo-full-tara-s0.mp3`.
+- **Changed:**
+  - New `scripts/prep-step-capping-vo.py` (Video 7's method): 11 slide clips cut at the pauses after each line, one fixed +12.5 dB gain + limiter (clips −16.2 to −17.9 LUFS), phrase-based word marks. Phrase starts from a Whisper base.en transcript of the 30 stretches between pauses; every line matched the script.
+  - `public/vo/HV-StepCapping/01–11.wav`, `src/videos/vo-durations.json` (real durations + marks, replacing the estimates), `work/HV-StepCapping/qa.json`.
+- **QA (stills at every cue):** the F1 headline steps on "Why", "step capping", "tell you"; 50,000 counts up on "one lady"; C3's ✗ card on "race", ✓ card on "daily cap"; 15,000 on "maximum"; ring on 18,078 at "personal"; zoom on day 15 at "contest", ring at "15,000". Torty never covers a target; no black tops; no names.
+- **Listen:** Whisper wrote "step-gapping" (0:06), "Koshika" (0:11) and "You still see" (0:50, script "you'll still see"): likely transcript slips.
+- **Length:** 73.4 s, inside the 75 s explainer guideline (the take is quicker than the 150 wpm estimate).
+
+## 2026-12-17 · HV-StepCapping · Spec, calendar mockup, stills checked; one Tara take generated
+- **Asked:** "Judge yourself and make it" (the storyboard's flags left to Claude).
+- **Decisions on the flags:** built as planned. Script word for word (length kept; trims stay the team's call). Day 15 read as today, gold = capped (Day 15/60, Wed 16, avg 6,490 = the mean with day 15 at 15,000). No day card in the intro. 18,000 (voice) vs 18,078 (screen) and "I remember thinking" kept.
+- **Changed:**
+  - `src/videos/step-capping.ts` (new, 11 slides: F1 intro, C1, E12, E7, E14, C3, C1, S2 ×2, E7, F2), registered in `index.ts`.
+  - `src/screens/step-capping-screens.tsx` (new): `cap-calendar`, the 60 Days Consistency Calendar rebuilt light (the recording's header is dark), days 1–20 with the recording's values, day 15 a gold 15,000, five-tab bar, no greeting (it names the member). Registered in `SCREENS`; row in `SCREENS.md`.
+  - **C1 `number.atWord`** (`types.ts`, `layout-system.ts`, `build.ts`, `TypeLayouts.tsx`): the count-up starts on a spoken word, and the number stays hidden until then (it showed a big "0" before). Default unchanged (0.3 s), so earlier videos render the same.
+  - `src/videos/vo-durations.json`: **estimated** durations for HV-StepCapping (150 wpm, no files), for the stills and the silent draft only; replaced when the take is split.
+- **From the stills:** C3 right card "A habit you keep up" left "up" alone → "A habit to keep"; E7 "Tomorrow, show up again" wrapped (E7's size estimate runs small on wide letters) → "Show up again" (the voice's words); C1 count-ups start on "one lady" / "maximum" so the slides aren't empty for ~5 s.
+- **Voice:** one Tara take (stability 0, eleven_v4), the whole script as one prompt, 499 credits, flow `Dz6Bnyq2uzZtpw0aO4hE` node "Step Capping (EN) · Tara, stability 0". Waiting for the team to download and attach it.
+- **Output:** `out/HV-StepCapping.mp4`, a silent draft (music only, estimated timings).
+
+---
 ## 2026-12-17 · HV-Streak + HV-StreakRitual · Specs built, stills checked; one Tara take generated
 - **Asked:** "Judge yourself and make it" (the storyboard's open questions left to Claude).
 - **Decisions taken:** two videos (each near the 75 s limit; one 2-min video would break it); the night screen kept as recorded (the clean status bar sits on the night sky and reads as night, not a black patch: checked in the stills); the reset shown only as "ends at 0" (no claim about when); level-up slide stays on the level bar (no recording of the commitment prompt); first-person lines read by Tara as written; "check Koshiqa streak" kept; Video 1 ends on the E7 key message (no sign-off line invented); line icons for the Torty Store goodies.

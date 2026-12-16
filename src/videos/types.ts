@@ -37,7 +37,7 @@ export type VideoSlide = {
   /** A: the supporting line under the verdict (`title`), up to 12 words */
   sub?: string;
   /** C1: the number; `title` becomes the small eyebrow above it */
-  number?: { value: number; decimals?: number; prefix?: string; unit?: string; label: string };
+  number?: { value: number; decimals?: number; prefix?: string; unit?: string; label: string; /** count up as this word is spoken (default: as the slide starts) */ atWord?: string };
   /** C2 (3 things) / C4 (3 stages): `items` with `icon` or `image`; `atWord` syncs each one to the voiceover */
   /** E1–E14: the scene's content (see MotionContent); anything left out uses the reel's example. E9/E13 also use `screen`. */
   motion?: { [K in MotionCode]: Partial<MotionContent[K]> }[MotionCode];

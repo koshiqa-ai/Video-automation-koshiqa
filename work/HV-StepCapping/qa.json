@@ -1,0 +1,105 @@
+{
+ "id": "HV-StepCapping",
+ "seconds": 73.4,
+ "slides": [
+  {
+   "n": 1,
+   "code": "F1",
+   "frame": 284,
+   "sec": 9.7,
+   "peek": null,
+   "title": "18,000 steps today?",
+   "vo": "“I did 18,000 steps today. Why can I only see 15,000 in the contest?” That’s step capping. Let me tell you why we do that."
+  },
+  {
+   "n": 2,
+   "code": "C1",
+   "frame": 632,
+   "sec": 11.6,
+   "peek": "right surprised",
+   "title": "Our first contest",
+   "vo": "On the very first day of our first contest at Koshiqa, one lady did 50,000 steps just to get to the top of the leaderboard. Fifty thousand. On day one."
+  },
+  {
+   "n": 3,
+   "code": "E12",
+   "frame": 773,
+   "sec": 4.7,
+   "peek": "left worried",
+   "title": null,
+   "vo": "She ended up with blisters on her feet but we learnt the lesson too."
+  },
+  {
+   "n": 4,
+   "code": "E7",
+   "frame": 890,
+   "sec": 3.9,
+   "peek": "right thinking",
+   "title": null,
+   "vo": "I remember thinking, is this what we want people to do?"
+  },
+  {
+   "n": 5,
+   "code": "E14",
+   "frame": 1022,
+   "sec": 4.4,
+   "peek": "left happy",
+   "title": null,
+   "vo": "We wanted people to build a habit they could keep up."
+  },
+  {
+   "n": 6,
+   "code": "C3",
+   "frame": 1306,
+   "sec": 9.5,
+   "peek": "right determined",
+   "title": "Race each other?",
+   "vo": "And we realised, right there on the first day, that the contest was making people feel like they had to race each other. So we added a daily cap."
+  },
+  {
+   "n": 7,
+   "code": "C1",
+   "frame": 1539,
+   "sec": 7.8,
+   "peek": "left thinking",
+   "title": "60-day challenge",
+   "vo": "In our 60-day consistency challenge, on any given day, a maximum of 15,000 steps goes towards that total."
+  },
+  {
+   "n": 8,
+   "code": "S2",
+   "frame": 1751,
+   "sec": 7.1,
+   "peek": "right happy",
+   "title": "Your step record",
+   "vo": "So if you did 18,000 today, you’ll still see all 18,000 in your personal step record in the app."
+  },
+  {
+   "n": 9,
+   "code": "S2",
+   "frame": 1886,
+   "sec": 4.5,
+   "peek": "left smile",
+   "title": "15,000 in the contest",
+   "vo": "In the contest, you’ll see 15,000."
+  },
+  {
+   "n": 10,
+   "code": "E7",
+   "frame": 2027,
+   "sec": 4.7,
+   "peek": "right smile",
+   "title": null,
+   "vo": "And then tomorrow, you get to show up again and do what feels right for you."
+  },
+  {
+   "n": 11,
+   "code": "F2",
+   "frame": 2195,
+   "sec": 5.6,
+   "peek": null,
+   "title": "Consistency beats intensity?",
+   "vo": "Did we take the right call? Do you also feel consistency beats intensity?"
+  }
+ ]
+}

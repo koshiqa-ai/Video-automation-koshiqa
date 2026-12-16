@@ -120,7 +120,7 @@ export type LSSlide = {
   /** FAQ answer card: the supporting line under the verdict (title) + Torty's pose */
   answer?: { sub: string; pose: FlatPose };
   /** C1 big number */
-  number?: { value: number; decimals?: number; prefix?: string; unit?: string; label: string };
+  number?: { value: number; decimals?: number; prefix?: string; unit?: string; label: string; /** seconds: the count-up starts (default 0.3) */ at?: number };
   /** C2 trio / C4 flow: items appear at `times`; `image` = a public/ image instead of an icon */
   nodes?: { text: string; icon?: string; image?: string }[];
   nodeTimes?: number[];
