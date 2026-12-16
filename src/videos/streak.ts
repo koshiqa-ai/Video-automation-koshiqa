@@ -34,7 +34,7 @@ export const STREAK: HelpVideoSpec = {
       vo: "For your daily steps, we give that consistency a number. We call it your streak." },
 
     // 2 · Three things to remember
-    { code: "P1", title: "Three things", peek: { expr: "thinking", side: "left" },
+    { code: "P1", title: "Three things", minSec: 3.6, peek: { expr: "thinking", side: "left" },
       items: [{ text: "4,000 a day" }, { text: "Not 3,999" }, { text: "Check before bed" }],
       vo: "There are just three things to remember." },
 

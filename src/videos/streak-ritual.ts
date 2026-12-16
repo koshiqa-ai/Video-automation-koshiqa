@@ -36,7 +36,7 @@ export const STREAK_RITUAL: HelpVideoSpec = {
 
     // 2 · Have fun with it
     { code: "E4", peek: { expr: "determined", side: "right" },
-      motion: { first: "Have fun keeping it", next: "Love the process" },
+      motion: { first: "Have fun with it", next: "Love the process" },
       vo: "And we want you to have fun keeping that promise. Our product team wants you to fall in love with the process of building a habit." },
     // the streak page's level bar. No peek: "Keep it going" spans the bottom
     { code: "S2", title: "Level up", accent: "up",

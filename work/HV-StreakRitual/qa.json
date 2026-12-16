@@ -1,12 +1,12 @@
 {
  "id": "HV-StreakRitual",
- "seconds": 79.1,
+ "seconds": 60.2,
  "slides": [
   {
    "n": 1,
    "code": "F1",
-   "frame": 415,
-   "sec": 14.1,
+   "frame": 296,
+   "sec": 10.1,
    "peek": null,
    "title": "A bedtime ritual",
    "vo": "One of my favourite things I've heard from our community is that this has become a bedtime ritual. People get into bed, and make sure that they check Koshiqa streak before they sleep."
@@ -14,8 +14,8 @@
   {
    "n": 2,
    "code": "C2",
-   "frame": 744,
-   "sec": 11,
+   "frame": 573,
+   "sec": 9.2,
    "peek": "right excited",
    "title": "Right back up",
    "vo": "And if by chance, they see that they're still 100, 200, sometimes 500 steps short. So they get right back up to finish those steps."
@@ -23,8 +23,8 @@
   {
    "n": 3,
    "code": "E7",
-   "frame": 990,
-   "sec": 8.2,
+   "frame": 770,
+   "sec": 6.6,
    "peek": "left smile",
    "title": null,
    "vo": "I especially love hearing that this happens when there's no contest on. They're keeping a promise to themselves."
@@ -32,8 +32,8 @@
   {
    "n": 4,
    "code": "E4",
-   "frame": 1331,
-   "sec": 11.4,
+   "frame": 1010,
+   "sec": 8,
    "peek": "right determined",
    "title": null,
    "vo": "And we want you to have fun keeping that promise. Our product team wants you to fall in love with the process of building a habit."
@@ -41,8 +41,8 @@
   {
    "n": 5,
    "code": "S2",
-   "frame": 1543,
-   "sec": 7.1,
+   "frame": 1163,
+   "sec": 5.1,
    "peek": null,
    "title": "Level up",
    "vo": "So every time you level up, Torty asks you to make a fresh commitment to yourself."
@@ -50,8 +50,8 @@
   {
    "n": 6,
    "code": "C1",
-   "frame": 1848,
-   "sec": 10.2,
+   "frame": 1396,
+   "sec": 7.8,
    "peek": "left excited",
    "title": "Torty Store goodies",
    "vo": "And at certain milestones, you unlock goodies from the Torty Store. They come in your medal kit when you finish your 60-day contest."
@@ -59,8 +59,8 @@
   {
    "n": 7,
    "code": "C2",
-   "frame": 2200,
-   "sec": 11.7,
+   "frame": 1659,
+   "sec": 8.8,
    "peek": "right happy",
    "title": "Torty in your life",
    "vo": "And that's how Torty starts finding a place in your life. A T-shirt in your wardrobe, a bottle on your desk, a medal hanger on your wall."
@@ -68,8 +68,8 @@
   {
    "n": 8,
    "code": "F2",
-   "frame": 2365,
-   "sec": 5.5,
+   "frame": 1799,
+   "sec": 4.7,
    "peek": null,
    "title": "One step at a time",
    "vo": "Little reminders of a habit you've built, one step at a time."

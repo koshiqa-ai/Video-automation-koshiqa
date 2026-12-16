@@ -14,6 +14,17 @@ Entry format:
 
 ---
 
+## 2026-12-17 · HV-Streak + HV-StreakRitual · Tara take in, split per slide, final renders (52.6 s + 60.2 s)
+- **Asked:** the team attached the take (`ElevenLabs_audio_elevenlabs-v4_At_Koshiqa__our_2026-12-16T20_16_02.mp3`, 103.4 s, −28.1 LUFS), stored as `work/HV-Streak/vo-full-tara-s0.mp3`.
+- **Changed:**
+  - New `scripts/prep-streak-vo.py` (Zero Steps method): 44 stretches between pauses; phrase starts from a Whisper base.en transcript of each stretch (all 17 lines matched the script); first 21 stretches → HV-Streak's 9 clips, the other 23 → HV-StreakRitual's 8; one fixed +12 dB gain + limiter; phrase-based word marks.
+  - `public/vo/HV-Streak/01–09.wav`, `public/vo/HV-StreakRitual/01–08.wav`; `src/videos/vo-durations.json` (measured durations + marks, replacing the estimates); `work/*/qa.json`.
+  - `src/videos/streak.ts`: P1 `minSec: 3.6` (the line is 1.6 s; the three points need time to read).
+  - `src/videos/streak-ritual.ts`: E4 first step "Have fun keeping it" wrapped ("it" alone on line 2) → "Have fun with it".
+- **QA:** both pass. Checked at each slide's end and every 1.25 s through both videos: F1 headlines change on "built", "heart" and "bed"; the streak chip zoom + ring on "streak"; the week row ring on "row"; 3,999 → chip 0 with the ring on "zero"; the night Home zoom on "count"; C2 items on "smartwatch / Google / Apple", "100 / 200 / 500", "T-shirt / bottle / medal"; Level 4 ringed on "commitment"; C1 60 days. Torty never covers a target; no black tops, recorder overlays or visible email; mixes −16.5 and −17.1 LUFS.
+- **Output:** `out/HV-Streak.mp4` (52.6 s, 9 slides), `out/HV-StreakRitual.mp4` (60.2 s, 8 slides), `out/HV-Streak-qa.png`, `out/HV-StreakRitual-qa.png`.
+- **Open:** Whisper heard "Koshiqa" as "Koshika"/"Kushi Ka" and "Torty" as "Dotty/Totti/Torti" (transcript errors most likely; listen at V1 0:00, 0:36, 0:43 and V2 0:05, 0:22, 0:28, 0:33); "medal" heard as "metal" (V2 0:31, 0:40); when the chip drops to 0; the commitment-prompt screen; goodies photos; Hindi versions not started.
+
 ## 2026-12-17 · HV-StepCapping · Tara take in, split per slide, final render (73.4 s)
 - **Asked:** the team attached the take (`ElevenLabs_audio_elevenlabs-v4__I_did_18_000_s_2026-12-16T20_16_00.mp3`, 66.7 s, −28.7 LUFS), stored as `work/HV-StepCapping/vo-full-tara-s0.mp3`.
 - **Changed:**
