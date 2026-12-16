@@ -14,6 +14,18 @@ Entry format:
 
 ---
 
+## 2026-12-17 · HV-Streak + HV-StreakRitual · Streak script → two explainer storyboards for review
+- **Asked:** "use /koshiqa-help-video to generate the video and change the numbers in layout according to script", with the team's Streak script and two Android recordings (WhatsApp videos 2026-12-15 11.30.54: Rec A 0:41, 576 × 1296, Home 2,053 → 4,053, the streak celebration and streak page; Rec B 0:06, 1080 × 2520, Home at night, 0 steps, streak 0).
+- **Changed:**
+  - New `scripts/prep-streak-screens.py` → `work/HV-Streak/02, 05, 06, 06b, 07.png` (recorder tab inpainted, nav bar cut). Numbers changed to the script's: 06 Home at 3,999 with the ring's flame greyed and 06b the streak chip 4 → 0; 07 the night Home at 3,800 (ring 95 %, parts 2,450 / 1,050 / 300, chip 4), email blurred; 02 the morning part 1,397 → 3,397 so the parts add up to 4,053.
+  - `work/HV-Streak/storyboard.json` → `storyboards/HV-Streak.html` (9 beats, ~55 s); `work/HV-StreakRitual/storyboard.json` → `storyboards/HV-StreakRitual.html` (8 beats, ~72 s).
+- **Why / decisions:**
+  - **Type: explainer** (what a streak is, its rules, why it matters; no taps to follow).
+  - **Split into two videos:** the script is ~320 words (~2:05), over the 75 s limit. Split where the story starts ("One of my favourite things…"), nothing cut: Video 1 = streak + three rules (F1, S2, P1, C1, S2, S2 before → after, S2 night, C2, E7 ending); Video 2 = the bedtime ritual, levelling up, the Torty Store (F1, C2, E7, E4, S2, C1, C2, F2). Offered one long video as the alternative.
+  - Script kept word for word; only the stray ",." at the end of "a medal hanger on your wall" fixed.
+  - Raw frames, probes and the recordings are not committed (real names and an email address).
+- **Open (flagged in the storyboards):** one video or two; the night screen's dark top (kept, as it's the app's night sky, vs a mockup); when the streak chip drops to 0; no screen of Torty asking for a fresh commitment; who the first-person lines belong to; "check Koshiqa streak" as written; no sign-off for Video 1; photos of the T-shirt, bottle and medal hanger; bottle and medal line icons to draw.
+
 ## 2026-12-17 · HV-StepCapping · Storyboard for review (why can I only see 15,000 in the contest?)
 - **Asked:** "use /koshiqa-help-video to generate the video" from the team's Step Capping script and one silent Android recording (WhatsApp copy, 2026-12-16 16.53.48, 19.5 s: Home 18,078 → Madhya Pradesh Medal Contest, Day 15/60 → 60 Days Consistency Calendar, day 15 gold 15,000).
 - **Changed:**

@@ -1,0 +1,113 @@
+{
+  "title": "Streak · Video 1 · What's your streak? (3 things to remember)",
+  "type": "explainer",
+  "subtitle": "Streak script (team, 2026-12-17), first half, word for word · screens from the two streak recordings (WhatsApp videos 2026-12-15 11.30.54), numbers changed to the script's · 9 slides, about 55–60 s · voice: Tara, stability 0, one take",
+  "beats": [
+    {
+      "n": "card",
+      "section": "Hook",
+      "layout": "F1",
+      "card": "A better routine → built by habits → consistency",
+      "vo": "At Koshiqa, our purpose is to help you build a better routine. A better routine is built by habits. And at the heart of every habit is consistency.",
+      "flags": [
+        "<b>Type: explainer</b>. The script says what a streak is, the rules behind it and why it matters; there are no taps to follow, so it isn't a walkthrough.",
+        "<b>Split into two videos (recommended).</b> The whole script is about 320 words, about 2:05 at Tara's pace, well over the 75 s explainer limit. It splits cleanly where the story starts (\"One of my favourite things…\"): <b>Video 1</b> (this page) = what a streak is + the three rules, about 55–60 s; <b>Video 2</b> (<code>storyboards/HV-StreakRitual.html</code>) = the bedtime ritual, levelling up and the Torty Store, about 70 s. Nothing is cut or reworded for the split. If you'd rather have one 2-minute video, say so: Video 2's opening card becomes an E7 slide instead of a second intro.",
+        "<b>F1 intro</b>: the headline follows the voice: \"A better routine\" (Torty <code>smile</code>) → \"Built by habits\" (<code>determined</code>, on \"habits\") → \"At its heart: consistency\" (<code>excited</code>, on \"consistency\"). No day card.",
+        "<b>Numbers changed to the script</b> (as asked): the ring on slide 6 reads 3,999 (the recording showed 4,053), the night screen on slide 7 reads 3,800 (the recording showed 0), and the morning totals were fixed so the three parts add up. Each change is listed on its slide and in <code>scripts/prep-streak-screens.py</code>.",
+        "<b>Scene types (3)</b>: C1, C2, E7, plus F1, P1 and four phone slides. No scene runs twice in a row."
+      ]
+    },
+    {
+      "n": "#02",
+      "section": "Your streak",
+      "layout": "S2",
+      "card": "Your streak",
+      "vo": "For your daily steps, we give that consistency a number. We call it your streak.",
+      "image": "02.png",
+      "flags": [
+        "<b>Home with a 4-day streak</b> (Rec A 0:37). The headline shows first (<code>titleFirst</code>), then the phone zooms into the streak chip at the top left (the flame with 4) on \"number\" and rings it on \"streak\". Torty peeks from the right.",
+        "<b>Changed</b>: the 12am–12pm total 1,397 → 3,397, so 3,397 + 656 + 0 adds up to the 4,053 in the ring (the recording's own 0:12.5 frame shows 3,397; its later frames show 1,397, which doesn't add up).",
+        "<b>Cleaned</b>: the recorder's floating tab on the right edge removed, the Android navigation bar cut off; the status bar is replaced by a clean one."
+      ]
+    },
+    {
+      "n": "card",
+      "section": "Three things to remember",
+      "layout": "P1",
+      "card": "3 things to remember: 4,000 a day · Not 3,999 · Check before bed",
+      "vo": "There are just three things to remember.",
+      "flags": [
+        "<b>P1 numbered pointers</b>: heading \"3 things to remember\", then \"4,000 a day\", \"Not 3,999\", \"Check before bed\" pop in one by one. It gives the viewer the map before the three rules; each rule then gets its own slide."
+      ]
+    },
+    {
+      "n": "card",
+      "section": "Three things to remember",
+      "layout": "C1",
+      "card": "4,000 steps a day",
+      "vo": "One. Complete a minimum of 4,000 steps a day to keep your streak going.",
+      "flags": [
+        "<b>C1</b> (one striking number): eyebrow \"ONE · EVERY DAY\", the number 4,000 counting up with the unit \"steps\", label \"minimum, to keep it going\"."
+      ]
+    },
+    {
+      "n": "#05",
+      "section": "Three things to remember",
+      "layout": "S2",
+      "card": "Days in a row",
+      "vo": "The number you see is how many days in a row you've hit that goal.",
+      "image": "05.png",
+      "flags": [
+        "<b>The streak page</b> (Rec A 0:33.6): flame 4, Fri–Mon ticked, \"Hit 4K steps daily to grow your streak, miss a day, and it resets!\". The phone zooms into the week row on \"days\" and the four ticked days are ringed on \"row\". No Torty: the \"Keep it going\" button spans the bottom.",
+        "The app writes \"4K\"; the voice says \"4,000\". Same number, so the screen is kept as it is."
+      ]
+    },
+    {
+      "n": "#06",
+      "section": "Three things to remember",
+      "layout": "S2",
+      "card": "3,999? Back to zero",
+      "vo": "Two. Make sure you hit 4,000. Even if you finish the day at 3,999 steps, your streak resets to zero.",
+      "image": "06.png",
+      "flags": [
+        "<b>Before → after on one screen</b>: Home at <b>3,999</b>, the ring's flame grey (goal not reached), streak chip 4; on \"zero\" it crossfades to <code>06b.png</code>, the same screen with the streak chip at <b>0</b>, and the chip is ringed. Torty peeks from the right, <code>worried</code>.",
+        "<b>Changed to the script's numbers</b> (from slide 2's screen): 4,053 → 3,999, the 12am–12pm total 3,397 → 3,343 (so the parts add up), the ring's flame greyed (the grey flame is taken from the recording's own 2,053 frame). 06b: the chip 4 → 0.",
+        "<b>Please check</b>: does the chip drop to 0 at midnight, or the next time the app opens? The slide only shows that it ends at 0, not when."
+      ]
+    },
+    {
+      "n": "#07",
+      "section": "Three things to remember",
+      "layout": "S2",
+      "card": "Check before bed",
+      "vo": "Three. Check your step count in Koshiqa before you go to sleep.",
+      "image": "07.png",
+      "flags": [
+        "<b>Home at night</b> (Rec B 0:03): the app's night sky with the moon, so it reads as bedtime. The phone zooms into the ring on \"step count\". Torty peeks from the right, <code>smile</code>.",
+        "<b>Changed to the script</b>: the recording showed 0 steps and a 0 streak. It now shows <b>3,800</b> (200 short, the script's own example a few lines later), the ring filled to 95 %, the day's parts 2,450 / 1,050 / 300 with their bars, and the streak chip at 4 (the same member, the night after slide 5's Monday). Email address blurred.",
+        "⚠ <b>Dark top</b>: our rule is that a recording with a dark top is rebuilt as a coded mockup, because it looks like a black patch. Here the dark top is the app's night sky, which is the point of the slide. I'd keep it (the clean status bar inverts to white on it); if it looks like a patch in the stills, I'll rebuild it as a mockup with the same night sky."
+      ]
+    },
+    {
+      "n": "card",
+      "section": "Three things to remember",
+      "layout": "C2",
+      "card": "Slightly different totals",
+      "vo": "Your smartwatch, Google Fit, and Apple Health can show slightly different totals.",
+      "flags": [
+        "<b>C2</b> (three things): \"Smartwatch\", \"Google Fit\", \"Apple Health\", each landing as it's spoken, with plain line icons (watch, phone, heart). No Google or Apple logos: we don't draw third-party logos."
+      ]
+    },
+    {
+      "n": "card",
+      "section": "Three things to remember",
+      "layout": "E7",
+      "card": "The number in Koshiqa counts toward your streak",
+      "vo": "The number you see in Koshiqa is the one that counts toward your streak.",
+      "flags": [
+        "<b>E7</b> (the key message, and Video 1's closing line): \"The number in Koshiqa\" / \"counts toward your streak\", with \"counts toward your streak\" boxed in mint and the flame icon above.",
+        "<b>Ending</b>: explainers may end on an E7 instead of F2. The script has no sign-off line for Video 1; if you want one (e.g. \"Koshiqa. India's 10,000 step app.\" as in the referral video), send it and I'll add an F2."
+      ]
+    }
+  ]
+}
