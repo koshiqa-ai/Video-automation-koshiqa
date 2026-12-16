@@ -1,7 +1,7 @@
 {
   "title": "Referral · Video 2 · The Torty Referral Contest (how referral works)",
   "type": "walkthrough",
-  "subtitle": "Referral Script 2 (\"User's Story\") word for word, plus drafted how-to lines (marked ✎) taken from the app's own screens · screens from both referral recordings (WhatsApp videos, 2026-12-15) · 12 slides, about 65–70 s · voice: Tara, stability 0, one take after approval",
+  "subtitle": "Referral Script 2 (\"User's Story\") word for word, plus drafted how-to lines (marked ✎) taken from the app's own screens · screens from the three referral recordings (WhatsApp videos, 2026-12-15) · team, 2026-12-17: the old reward rules as scripted, the NEW referral page, the friend still gets 500 Koins · 12 slides, about 65–70 s · voice: Tara, stability 0, one take after approval",
   "beats": [
     {
       "n": "photo",
@@ -53,14 +53,15 @@
       ]
     },
     {
-      "n": "#03",
+      "n": "#09",
       "section": "The Torty Referral Contest",
       "layout": "S2",
       "card": "Torty Referral Contest",
       "vo": "Announcing the Torty Referral Contest. Let me explain you how referral works.",
-      "image": "03.png",
+      "image": "09.png",
       "flags": [
-        "<b>Name first</b> (<code>titleFirst</code>): \"Torty Referral Contest\" alone, then the referral page rises under it (\"Hey, your referral journey begins!\"). From the referral recording, 0:32; code blurred.",
+        "<b>Name first</b> (<code>titleFirst</code>): \"Torty Referral Contest\" alone, then the <b>new referral page</b> rises under it: the \"1 Crore Indians\" banner with Torty, \"Koshiqa is not just an app, it's a mission!\" (the third recording, 0:17; the recorder's tab removed).",
+        "<b>The new page's top banner</b> says \"Referral rewards just got upgraded\" and links to the app's \"Referral logic revised\" screen, which lists the <b>new</b> rules. The video follows the old rules, as you decided; that screen isn't shown.",
         "<b>The name</b>: the app calls it \"your referral journey\" and \"Become a Partner\"; \"Torty Referral Contest\" doesn't appear in the app. OK to use as the campaign name?",
         "<b>\"Let me explain you\"</b>: voiced as written (as in the Capping Card video). Say if you want \"Let me explain how referral works\"."
       ]
@@ -119,7 +120,7 @@
       "vo": "✎ Share your referral code with friends on WhatsApp. Your friend gets 500 Koins, and you get 1,000.",
       "image": "08.png",
       "flags": [
-        "The same cleaned referral page as Video 1 (0:38), with the code blurred. <b>Ring</b> on the WhatsApp button on \"WhatsApp\". 500 and 1,000 are from the app (\"Your friend gets 500 / You get 1,000\")."
+        "<b>⚠ Old page design, placeholder.</b> The new recording stops at the top of the new page and never scrolls to the code and WhatsApp button. Until a recording of that part arrives, this slide uses the older page (0:38, code blurred). <b>Ring</b> on WhatsApp on \"WhatsApp\". 500 and 1,000 are from the app; the friend's 500 Koins confirmed by the team (2026-12-17)."
       ]
     },
     {
@@ -129,7 +130,7 @@
       "card": "How it works",
       "vo": "✎ Your friend joins a contest and finishes a 3-day streak. Within 24 hours, you both get rewarded.",
       "flags": [
-        "<b>C4</b> (A → B → C): \"Join a contest\" → \"3-day streak\" → \"Both rewarded\", each landing as it's said. It's the app's \"How does it work?\" section (\"Your friend completes 2 steps: join a contest, finish a 3-day streak… you'll both get your referral bonus within 24 hours\"), shown as a scene rather than a screenshot."
+        "<b>C4</b> (A → B → C): \"Join a contest\" → \"3-day streak\" → \"Both rewarded\", each landing as it's said. It's the app's \"How does it work?\" section (\"Your friend completes 2 steps: join a contest, finish a 3-day streak… you'll both get your referral bonus within 24 hours\"), shown as a scene rather than a screenshot. The old rules (as decided): a medal contest the friend can join <b>free</b>, plus a 3-day streak. The new rules need a paid pass; not used."
       ]
     },
     {

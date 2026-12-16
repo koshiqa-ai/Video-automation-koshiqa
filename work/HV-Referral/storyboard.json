@@ -50,17 +50,15 @@
       ]
     },
     {
-      "n": "#05",
+      "n": "#05n",
       "section": "Invite your circle",
       "layout": "S2",
       "card": "Invite your circle",
       "vo": "If you love being part of this journey, invite your friends, family, and colleagues to join you.",
-      "image": "05.png",
+      "image": "05n.png",
       "flags": [
-        "<b>From the referral recording (0:38)</b>: the referral page with the reward card (friend gets 500, you get 1,000), the code and the WhatsApp button mid-screen. The headline shows first (<code>titleFirst</code>), then the phone rises; the WhatsApp button is ringed on \"invite\". Torty peeks from the left. (The page top at 0:32 put the code and button at the very bottom, under Torty and cut by the phone.)",
-        "<b>Cleaned</b>: the recorder's floating tab and circle on the right edge removed, the next \"Voices of Koshiqa\" card peeking in at the bottom-right painted out, the Android navigation bar cut off (<code>scripts/prep-referral-screens.py</code>); the status bar with the red recorder pill is replaced by a clean one.",
-        "Script 1 doesn't say <i>where</i> the page is (Explore Koshiqa → Invite Friends, or Profile → Your Referrals). I've left that to Script 2.",
-        "<b>Referral code blurred</b> (team, 2026-12-16)."
+        "<b>The new referral page</b> (team, 2026-12-17), from the third recording (0:17): \"1 Crore Indians\" banner with Torty. Name first (<code>titleFirst</code>), then the phone; Torty peeks from the left. No ring: the new page's code and WhatsApp button aren't in any recording yet (the old page at 0:38 had them).",
+        "<b>Cleaned</b>: the recorder's thin tab on the right edge is inpainted; cut above the \"Voices of Koshiqa\" photo (<code>scripts/prep-referral-contest-screens.py</code>). The status bar is replaced by a clean one."
       ]
     },
     {

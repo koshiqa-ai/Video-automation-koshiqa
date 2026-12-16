@@ -58,6 +58,18 @@ Entry format:
 
 ---
 
+## 2026-12-17 · HV-Referral + HV-ReferralContest · third recording: the new referral page; team keeps the old rules
+- **Asked:** the team attached a third recording (`WhatsApp_Video_2026-12-15_at_10.03.13.mp4`, 0:31, a newer build). It shows Home → Explore → Invite Friends → a **redesigned referral page** ("Referral rewards just got upgraded", 3/70 Referrals, the "1 Crore Indians" banner with Torty) → "Referral logic revised" (Old vs New).
+- **Found:** the app's "Referral logic revised" screen lists the script's rewards (T-shirt 10, bag 20, smartwatch 50; friend joins a medal contest **free**) as **Old**, and **New** as T-shirt 5, bag 10, smartwatch 20, pull-up bar 30, with a **paid pass** for the medal contest. Koins unchanged (1,000 per referral).
+- **Team answers (2026-12-17):** keep the **old rules as scripted** in both videos; use the **new referral page**; the friend still gets **500 Koins**.
+- **Changed:**
+  - `scripts/prep-referral-contest-screens.py`: new 09, the new page (Rec C 0:17.4, welcome message fully typed, recorder tab inpainted, cut at y 1220). Also copied to `work/HV-Referral/05n.png` and `public/screens/HV-Referral/05n.png`.
+  - **Video 1** (`referral-mission.ts`): the "Invite your circle" slide shows the new page. The WhatsApp ring is dropped (the new page's share section isn't recorded). Voice unchanged; re-rendered.
+  - **Video 2** storyboard: "Torty Referral Contest" now rises on the new page (09). The share slide keeps the old page as a flagged placeholder until the new share section is recorded. C4 notes the free contest (old rules).
+- **Open:** a recording that scrolls the new page down to the code + WhatsApp (and "How does it work?") would replace Video 2's placeholder and could bring back Video 1's ring. The new page's banner links to the new rules while the videos voice the old ones (team's call).
+
+---
+
 ## 2026-12-17 · HV-ReferralContest · Referral Video 2 (Script 2, "User's Story") storyboard for review
 - **Asked:** "there were two videos for it" (Script 2 is the second referral video; the second recording, Profile → Your Referrals, wasn't used in Video 1).
 - **Changed:**

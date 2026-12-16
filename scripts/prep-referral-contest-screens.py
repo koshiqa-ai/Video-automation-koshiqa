@@ -2,7 +2,9 @@
 (WhatsApp videos, 2026-12-15): Rec A 2:16 (Home → Explore → Invite Friends → referral page) and Rec B 0:18
 (Profile → settings → Account Settings → Your Referrals).
 
-usage: python3 -I scripts/prep-referral-contest-screens.py work/HV-Referral/recA.mp4 work/HV-Referral/recB.mp4 work/HV-ReferralContest
+usage: python3 -I scripts/prep-referral-contest-screens.py work/HV-Referral/recA.mp4 work/HV-Referral/recB.mp4 work/HV-ReferralContest [recC]
+recC (optional, default work/HV-ReferralContest/recC.mp4): the team's third recording (WhatsApp video 2026-12-15 10:03,
+0:31), the newer build with the redesigned referral page.
 
 Every frame: the screen recorder's floating tab (a rounded outline half off the right edge) and its small circle are
 inpainted (OpenCV Telea); the Android navigation bar (from y 1237) is cut off. The status bar (with the red recorder
@@ -13,7 +15,11 @@ pill) is replaced by the renderer.
   05 Explore page with Invite Friends, Rec A 0:25.1
   06 Profile, Rec B 0:08.5 · name, gender and age blurred
   07 Account Settings with Your Referrals, Rec B 0:13.4
-  08 referral page with the code + WhatsApp mid-screen = HV-Referral's 05 (Rec A 0:38.1, cleaned by prep-referral-screens.py)
+  08 referral page with the code + WhatsApp mid-screen = HV-Referral's 05 (Rec A 0:38.1, cleaned by prep-referral-screens.py);
+     the OLD page design, kept only until the new page's share section is recorded
+  09 the NEW referral page (Rec C 0:17.4, welcome message fully typed): "Referral rewards just got upgraded", 3/70
+     Referrals, the "1 Crore Indians" banner with Torty. The recorder's thin tab (right edge, y 132-284) is inpainted; cut
+     at y 1220, above the "Voices of Koshiqa" photo's top edge. Also copied to work/HV-Referral/05n.png for Video 1.
 """
 import shutil
 import subprocess
@@ -23,6 +29,7 @@ import cv2
 import numpy as np
 
 rec_a, rec_b, out = sys.argv[1], sys.argv[2], sys.argv[3]
+rec_c = sys.argv[4] if len(sys.argv) > 4 else f"{out}/recC.mp4"
 NAV = 1237
 
 
@@ -102,3 +109,13 @@ save(cv2.inpaint(im, tab_mask(im), 9, cv2.INPAINT_TELEA), "07")
 # 08 · referral page, code + WhatsApp mid-screen (HV-Referral's 05)
 shutil.copy("work/HV-Referral/05.png", f"{out}/08.png")
 print("wrote", f"{out}/08.png")
+
+# 09 · the new referral page (Rec C), also Video 1's "Invite your circle" screen
+im = grab(rec_c, 17.4, "09")
+w = im.shape[1]
+m = np.zeros(im.shape[:2], np.uint8)
+cv2.rectangle(m, (w - 13, 124), (w - 1, 292), 255, -1)
+im = cv2.inpaint(im, m, 7, cv2.INPAINT_TELEA)[:1220]
+cv2.imwrite(f"{out}/09.png", im)
+shutil.copy(f"{out}/09.png", "work/HV-Referral/05n.png")
+print("wrote", f"{out}/09.png", "and work/HV-Referral/05n.png", im.shape[1], "x", im.shape[0])

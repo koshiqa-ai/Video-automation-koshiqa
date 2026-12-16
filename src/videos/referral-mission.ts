@@ -2,15 +2,14 @@
 // Script: Referral Script 1 "Mission Centric" from the team's doc (2026-12-16), kept word for word except "2L" → "2 lakh"
 // and the reward lines joined into sentences; "In the end" is a direction (the F2 card), not spoken.
 // Storyboard: storyboards/HV-Referral.html. Team answers (2026-12-16): the script's reward numbers are right (10 / 20 / 50;
-// the app's milestone screen gets updated); Torch Bearer left out; community photos go in the C2 circles when they
+// the app's milestone screen gets updated; 2026-12-17: the old rules, as scripted, even though the app's "Referral logic
+// revised" screen lists them as Old); Torch Bearer left out; community photos go in the C2 circles when they
 // arrive (line icons until then); the referral code is blurred.
-// Screen: the referral page from the team's Android recording (WhatsApp video 2026-12-15, settled at 0:38.1: the
-// reward card, the blurred code and WhatsApp mid-screen), prepped by
-// scripts/prep-referral-screens.py. Image px 560 × 1237.
+// Screen: the NEW referral page ("1 Crore Indians" banner) from the team's third recording (WhatsApp video
+// 2026-12-15 10:03, 0:17.4), prepped by scripts/prep-referral-contest-screens.py (team, 2026-12-17: use the new page).
+// The old page (0:38.1, code + WhatsApp, scripts/prep-referral-screens.py) was used until then.
 // Voice: Tara, stability 0 (src/data/voices.json), one take for the whole script.
 import type { HelpVideoSpec } from "./types";
-
-const shot = (n: string, extra: object = {}) => ({ image: `screens/HV-Referral/${n}.png`, w: 560, h: 1237, ...extra });
 
 export const REFERRAL_MISSION: HelpVideoSpec = {
   id: "HV-Referral",
@@ -41,11 +40,10 @@ export const REFERRAL_MISSION: HelpVideoSpec = {
       number: { value: 1, unit: "crore", label: "Indians" },
       vo: "And now, it's time to spread it even further. Let's take this to 1 crore Indians." },
 
-    // 2 · Invite your circle: the referral page (name first, then the WhatsApp button is ringed on "invite")
-    // Torty on the left, away from the button (right of centre)
+    // 2 · Invite your circle: the NEW referral page (team, 2026-12-17), name first. Its share section (code + WhatsApp)
+    // isn't in any recording yet, so there's no ring; the "1 Crore Indians" banner follows the 1-crore slide.
     { code: "S2", title: "Invite your circle", accent: "circle", titleFirst: true, peek: { expr: "smile", side: "left" },
-      screen: shot("05"),
-      anno: { kind: "ring", target: { x: 418, y: 716, w: 108, h: 108, r: 54 }, atWord: "invite" },
+      screen: { image: "screens/HV-Referral/05n.png", w: 576, h: 1220 },
       vo: "If you love being part of this journey, invite your friends, family, and colleagues to join you." },
     { code: "E6", peek: { expr: "happy", side: "right" },
       motion: { title: "Together, let's build", items: ["Healthier habits", "Stronger streaks", "Greener cities"] },
