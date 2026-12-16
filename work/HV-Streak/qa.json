@@ -1,0 +1,87 @@
+{
+ "id": "HV-Streak",
+ "seconds": 63.4,
+ "slides": [
+  {
+   "n": 1,
+   "code": "F1",
+   "frame": 366,
+   "sec": 12.5,
+   "peek": null,
+   "title": "A better routine",
+   "vo": "At Koshiqa, our purpose is to help you build a better routine. A better routine is built by habits. And at the heart of every habit is consistency."
+  },
+  {
+   "n": 2,
+   "code": "S2",
+   "frame": 577,
+   "sec": 7,
+   "peek": "right smile",
+   "title": "Your streak",
+   "vo": "For your daily steps, we give that consistency a number. We call it your streak."
+  },
+  {
+   "n": 3,
+   "code": "P1",
+   "frame": 684,
+   "sec": 3.6,
+   "peek": "left thinking",
+   "title": "3 things to remember",
+   "vo": "There are just three things to remember."
+  },
+  {
+   "n": 4,
+   "code": "C1",
+   "frame": 883,
+   "sec": 6.6,
+   "peek": "right determined",
+   "title": "One · every day",
+   "vo": "One. Complete a minimum of 4,000 steps a day to keep your streak going."
+  },
+  {
+   "n": 5,
+   "code": "S2",
+   "frame": 1083,
+   "sec": 6.7,
+   "peek": null,
+   "title": "Days in a row",
+   "vo": "The number you see is how many days in a row you've hit that goal."
+  },
+  {
+   "n": 6,
+   "code": "S2",
+   "frame": 1363,
+   "sec": 9.3,
+   "peek": "left worried",
+   "title": "3,999? Back to zero",
+   "vo": "Two. Make sure you hit 4,000. Even if you finish the day at 3,999 steps, your streak resets to zero."
+  },
+  {
+   "n": 7,
+   "code": "S2",
+   "frame": 1539,
+   "sec": 5.9,
+   "peek": "right smile",
+   "title": "Check before bed",
+   "vo": "Three. Check your step count in Koshiqa before you go to sleep."
+  },
+  {
+   "n": 8,
+   "code": "C2",
+   "frame": 1704,
+   "sec": 5.5,
+   "peek": "left thinking",
+   "title": "Slightly different totals",
+   "vo": "Your smartwatch, Google Fit, and Apple Health can show slightly different totals."
+  },
+  {
+   "n": 9,
+   "code": "E7",
+   "frame": 1893,
+   "sec": 6.3,
+   "peek": "right happy",
+   "title": null,
+   "vo": "The number you see in Koshiqa is the one that counts toward your streak."
+  }
+ ]
+}

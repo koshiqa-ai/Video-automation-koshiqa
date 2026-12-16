@@ -1,0 +1,162 @@
+{
+ "id": "HV-StreakRitual",
+ "type": "explainer",
+ "title": "Streak · Video 2 · A bedtime ritual (why streaks matter)",
+ "source": "HV-StreakRitual.html",
+ "sections": [
+  "Hook",
+  "The ritual",
+  "Have fun with it",
+  "The Torty Store",
+  "Close"
+ ],
+ "beats": [
+  {
+   "n": "card",
+   "kind": "card",
+   "section": "Hook",
+   "cut": false,
+   "hold": 13.0,
+   "card": "A bedtime ritual → Check before you sleep",
+   "vo": "One of my favourite things I've heard from our community is that this has become a bedtime ritual. People get into bed, and make sure that they check Koshiqa streak before they sleep.",
+   "role": null,
+   "layout": "F1",
+   "sub": null,
+   "was": null,
+   "why": null,
+   "flags": [
+    "Video 2 of 2: the second half of the script (Video 1 is storyboards/HV-Streak.html). Same type, explainer: it's the why, told as a story, with no taps to follow.",
+    "F1 intro: \"A bedtime ritual\" (Torty smile) → \"Check before you sleep\" (sleeping, on \"bed\"). If it stays one long video, this becomes an E7 slide (a second intro card in the middle of a video breaks our rule).",
+    "Who's speaking? \"One of my favourite things I've heard…\" and \"I especially love…\" are first person. Tara (the project voice) reads them as written. If they should sound like a founder or someone specific, tell me and we'll keep the words but credit the speaker on screen.",
+    "As written: \"check Koshiqa streak\" (not \"their Koshiqa streak\"). I've kept it; say if you'd like \"their\" added.",
+    "Scene types (4): C2, E7, E4, C1, plus F1/F2 and one phone slide. No scene runs twice in a row."
+   ]
+  },
+  {
+   "n": "card",
+   "kind": "card",
+   "section": "The ritual",
+   "cut": false,
+   "hold": 10.0,
+   "card": "Right back up: 100 · 200 · 500 short",
+   "vo": "And if by chance, they see that they're still 100, 200, sometimes 500 steps short. So they get right back up to finish those steps.",
+   "role": null,
+   "layout": "C2",
+   "sub": null,
+   "was": null,
+   "why": null,
+   "flags": [
+    "C2 (three things), using the script's numbers: \"100 short\", \"200 short\", \"500 short\" land on \"100\", \"200\" and \"500\"; heading \"Right back up\".",
+    "The first sentence has no main verb (\"And if by chance, they see that… short.\"). Voiced as written; it sounds natural read aloud."
+   ]
+  },
+  {
+   "n": "card",
+   "kind": "card",
+   "section": "The ritual",
+   "cut": false,
+   "hold": 7.0,
+   "card": "No contest on: a promise to themselves",
+   "vo": "I especially love hearing that this happens when there's no contest on. They're keeping a promise to themselves.",
+   "role": null,
+   "layout": "E7",
+   "sub": null,
+   "was": null,
+   "why": null,
+   "flags": [
+    "E7 (the key message): \"No contest on,\" / \"a promise to themselves\", with \"promise to themselves\" boxed and the heart icon above."
+   ]
+  },
+  {
+   "n": "card",
+   "kind": "card",
+   "section": "Have fun with it",
+   "cut": false,
+   "hold": 10.5,
+   "card": "Have fun keeping it → Love the process",
+   "vo": "And we want you to have fun keeping that promise. Our product team wants you to fall in love with the process of building a habit.",
+   "role": null,
+   "layout": "E4",
+   "sub": null,
+   "was": null,
+   "why": null,
+   "flags": [
+    "E4 (staircase: progress in stages): first step \"Have fun keeping it\", next step \"Love the process\" (\"fall in love with the process\" shortened to fit the step)."
+   ]
+  },
+  {
+   "n": "#05",
+   "kind": "screen",
+   "section": "Have fun with it",
+   "cut": false,
+   "hold": 6.5,
+   "card": "Level up",
+   "vo": "So every time you level up, Torty asks you to make a fresh commitment to yourself.",
+   "role": null,
+   "layout": "S2",
+   "sub": null,
+   "was": null,
+   "why": null,
+   "flags": [
+    "The streak page (Rec A 0:33.6, the same screen as Video 1's slide 5): the phone zooms into the Level 3 → Level 4 bar on \"level\" and rings \"Level 4\" on \"commitment\". No Torty: the \"Keep it going\" button spans the bottom.",
+    "⚠ Missing screen: the recording doesn't show Torty asking for a fresh commitment (it only appears when you level up). If you can record that moment (or send a screenshot), it replaces this screen. Otherwise this slide stays on the level bar."
+   ],
+   "image": "screens/HV-StreakRitual/05.png",
+   "w": 576,
+   "h": 1225
+  },
+  {
+   "n": "card",
+   "kind": "card",
+   "section": "The Torty Store",
+   "cut": false,
+   "hold": 9.0,
+   "card": "60-day contest → your medal kit",
+   "vo": "And at certain milestones, you unlock goodies from the Torty Store. They come in your medal kit when you finish your 60-day contest.",
+   "role": null,
+   "layout": "C1",
+   "sub": null,
+   "was": null,
+   "why": null,
+   "flags": [
+    "C1 (one striking number), the script's 60: eyebrow \"TORTY STORE GOODIES\", the number 60 with the unit \"days\", label \"then they come in your medal kit\".",
+    "The script doesn't say which milestones unlock which goodies, so the video doesn't either. Add them if you'd like them shown."
+   ]
+  },
+  {
+   "n": "card",
+   "kind": "card",
+   "section": "The Torty Store",
+   "cut": false,
+   "hold": 11.0,
+   "card": "Torty in your life: T-shirt · bottle · medal hanger",
+   "vo": "And that's how Torty starts finding a place in your life. A T-shirt in your wardrobe, a bottle on your desk, a medal hanger on your wall.",
+   "role": null,
+   "layout": "C2",
+   "sub": null,
+   "was": "A T-shirt in your wardrobe, a bottle on your desk, a medal hanger on your wall,.",
+   "why": "The stray comma before the full stop removed.",
+   "flags": [
+    "C2: heading \"Torty in your life\", then \"T-shirt\", \"Bottle\", \"Medal hanger\" landing on \"T-shirt\", \"bottle\" and \"medal\", with line icons (a T-shirt icon exists; a bottle and a medal icon get drawn in the same style).",
+    "Photos? Real photos of the Torty T-shirt, bottle and medal hanger would look much better in the circles than icons (as planned for the referral rewards). Send them if you have them."
+   ]
+  },
+  {
+   "n": "card",
+   "kind": "card",
+   "section": "Close",
+   "cut": false,
+   "hold": 5.0,
+   "card": "One step at a time",
+   "vo": "Little reminders of a habit you've built, one step at a time.",
+   "role": null,
+   "layout": "F2",
+   "sub": null,
+   "was": null,
+   "why": null,
+   "flags": [
+    "F2: Torty happy, \"One step at a time\" with \"step\" in white."
+   ]
+  }
+ ]
+}

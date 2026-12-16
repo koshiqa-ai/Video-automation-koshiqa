@@ -250,6 +250,9 @@ const PATHS: Record<string, string> = {
   tshirt: "M8.5 4L3.5 7l2 4 2-1v10h9V10l2 1 2-4-5-3c-.6 1.5-1.9 2.4-3.5 2.4S9.1 5.5 8.5 4z",
   backpack: "M6.5 11a5.5 5.5 0 0 1 11 0v9h-11zM9.5 5.8V4.5a2.5 2.5 0 0 1 5 0v1.3M9 14.5h6v3H9z",
   watch: "M8 7.5h8v9H8zM9 7.5l1-4.5h4l1 4.5M9 16.5l1 4.5h4l1-4.5M12 10v2.4l1.6 1.2",
+  // Torty Store goodies (HV-StreakRitual C2, until photos arrive)
+  bottle: "M10 2.5h4v3.2l1.8 2.3V20a1.2 1.2 0 0 1-1.2 1.2H9.4A1.2 1.2 0 0 1 8.2 20V8l1.8-2.3zM8.2 11.5h7.6M8.2 16.5h7.6",
+  medal: "M7.5 2.5l3 6.3M16.5 2.5l-3 6.3M12 21.5a5.3 5.3 0 1 0 0-10.6 5.3 5.3 0 0 0 0 10.6zM12 13.6l.9 1.9 2 .3-1.5 1.4.4 2-1.8-1-1.8 1 .4-2-1.5-1.4 2-.3z",
 };
 
 export const Icon: React.FC<{ name: string; size?: number; color?: string; stroke?: number }> = ({ name, size = 22, color = APP.ink, stroke = 2 }) => (

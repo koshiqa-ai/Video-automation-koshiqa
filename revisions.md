@@ -14,6 +14,18 @@ Entry format:
 
 ---
 
+## 2026-12-17 · HV-Streak + HV-StreakRitual · Specs built, stills checked; one Tara take generated
+- **Asked:** "Judge yourself and make it" (the storyboard's open questions left to Claude).
+- **Decisions taken:** two videos (each near the 75 s limit; one 2-min video would break it); the night screen kept as recorded (the clean status bar sits on the night sky and reads as night, not a black patch: checked in the stills); the reset shown only as "ends at 0" (no claim about when); level-up slide stays on the level bar (no recording of the commitment prompt); first-person lines read by Tara as written; "check Koshiqa streak" kept; Video 1 ends on the E7 key message (no sign-off line invented); line icons for the Torty Store goodies.
+- **Changed:**
+  - `src/videos/streak.ts` (HV-Streak, 9 slides: F1 intro, S2 zoom + ring on the streak chip, P1, C1 4,000, S2 week row, S2 3,999 → chip 0 (`then` at "resets", ring at "zero"), S2 night Home zoom, C2, E7) and `src/videos/streak-ritual.ts` (HV-StreakRitual, 8 slides: F1, C2 100/200/500 short, E7, E4, S2 level bar, C1 60 days, C2 goodies, F2); both in `index.ts`.
+  - `src/screens/ui.tsx`: `bottle` and `medal` line icons.
+  - `public/screens/HV-Streak/02, 05, 06, 06b, 07.png`, `public/screens/HV-StreakRitual/05.png`; `storyboards/HV-Streak.json`, `HV-StreakRitual.json` (imported).
+  - `src/videos/vo-durations.json`: **estimated** durations (no files) for both, until the take is split.
+- **From the stills:** P1 heading "3 things to remember" wrapped into the list → "Three things"; E7 line 1 "The number in Koshiqa" wrapped → "Koshiqa's number"; F1 `sleeping` pose overflowed the frame and hit the text → `wink`.
+- **Voice:** one Tara take (eleven_v4, stability 0) of both videos' lines, a blank line between slides: node "Streak Videos 1+2 (EN) · Tara, stability 0" (`b7LQPIUGJVNmEpYvUQxH`) in flow `Dz6Bnyq2uzZtpw0aO4hE`, 860 credits. Waiting for the team to download and attach it; then split per slide (first 9 clips → HV-Streak, last 8 → HV-StreakRitual), level, render, QA.
+- **Output:** `out/HV-Streak-qa.png`, `out/HV-StreakRitual-qa.png` (estimated timings: ~63 s and ~79 s; Tara is usually faster than the estimate).
+
 ## 2026-12-17 · HV-Streak + HV-StreakRitual · Streak script → two explainer storyboards for review
 - **Asked:** "use /koshiqa-help-video to generate the video and change the numbers in layout according to script", with the team's Streak script and two Android recordings (WhatsApp videos 2026-12-15 11.30.54: Rec A 0:41, 576 × 1296, Home 2,053 → 4,053, the streak celebration and streak page; Rec B 0:06, 1080 × 2520, Home at night, 0 steps, streak 0).
 - **Changed:**
